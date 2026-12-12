@@ -253,7 +253,8 @@ def _version(label):
     """Recording differences must survive punctuation/translation removal."""
     suffix = re.search(r"(?:(?<![a-z])|(?<=full)|(?<=tv))ver(?:sion)?\.?$", label, flags=re.I)
     key = _key(label[:suffix.start()] if suffix else label)
-    if key in {"inst", "instrumental", "offvocal", "karaoke", "カラオケ", "カラオケバージョン", "伴奏", "纯音乐"}:
+    if key in {"inst", "instrumental", "offvocal", "karaoke", "カラオケ", "カラオケバージョン",
+               "インスト", "インストゥルメンタル", "オフボーカル", "オフヴォーカル", "伴奏", "纯音乐"}:
         return "instrumental"
     if key in {"short", "shortsize", "ショート", "短版"}:
         return "short"
@@ -266,7 +267,7 @@ def _version(label):
         return ""
     if re.search(r"live|remix|acoustic|mix|cover|piano|arrang|edit|solo|duet|"
                  r"instrumental|offvocal|karaoke|voiceless|orchest|medley|spedup|slowed|"
-                 r"カラオケ|オルゴール|アレンジ|ピアノ|アコースティック|ライブ|"
+                 r"カラオケ|インスト|オフ[ボヴ]ォ?ーカル|オルゴール|アレンジ|ピアノ|アコースティック|ライブ|"
                  r"翻唱|伴奏|现场|纯音|钢琴|合唱|独唱|劇場版サイズ|ゲームサイズ|"
                  r"newrecording|newtake|rerecord|remaster|リマスター|再録|重新录制|重录|试听版|試聴版", key):
         return key

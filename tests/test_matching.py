@@ -24,7 +24,7 @@ class RecordingMatches(unittest.TestCase):
                 self.assertIsNone(result["target_id"])
 
     def test_same_length_alternate_versions(self):
-        for version in ["Inst.", "OFF VOCAL", "伴奏", "カラオケ", "Acoustic",
+        for version in ["Inst.", "OFF VOCAL", "伴奏", "カラオケ", "インスト", "オフボーカル", "Acoustic",
                         "Live", "Cloud Remix", "TV Size", "Short ver.", "2025 ver."]:
             with self.subTest(version=version):
                 other = song(2, name=f"Paper Stars ({version})")

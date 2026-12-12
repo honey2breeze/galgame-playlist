@@ -56,6 +56,17 @@ codex mcp get netease-music
 - 每批最多 100 首，写前保存意图，写后核对完整成员。结果未知时先读回。若创建未确认、写入不全或目标异常，请检查绑定和当次快照，避免重复创建。完成标志为对应运行目录的 `verified.json`。
 - 缓存与快照含个人收藏信息，保存在被 Git 忽略的 `data/`。登录信息位于当前账号的 `~/.config/netease-music-mcp/session.json`，以本地明文、仅文件所有者可读写的方式保存。请勿上传这些文件。
 
+## 复核后补入
+
+若已逐曲核对过待定项，可在本地准备 `data/review-decisions.json`，内容为对象数组。每项填写来源录音的 `source_id`、`source_type`、已检索候选的 `target_id` 和具体依据 `reason`。仅对曲名、版本、时长一致的候选开放复核。程序会核实在线详情，拒绝重复 ID、已确认项变更和不在原计划内的候选。
+
+```sh
+.venv/bin/python -m netease_mcp.review data/verified-plan.json data/review-decisions.json data/final-plan.json
+.venv/bin/python -m netease_mcp.report data/final-plan.json data/pending.csv --pending-only
+"$QQ_PYTHON" -m netease_mcp.qq_source "$QQ_PLAYLIST_ID" data/fresh.json
+.venv/bin/python -m netease_mcp.sync data/fresh.json data/final-plan.json data/sync --apply
+```
+
 ## 开发与验证
 
 ```sh
