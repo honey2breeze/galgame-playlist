@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+data/
+.env*
+*.log
+*.sqlite*
+*.png
+*.csv
+*cookie*
+*session*.json
+.DS_Store
+.pytest_cache/
+.ruff_cache/
