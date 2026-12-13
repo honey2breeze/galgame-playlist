@@ -8,7 +8,7 @@
 | ---: | ---: | ---: | --- |
 | 1,928 首 | 1,903 首 | 191 组 | 2026-12-13 |
 
-**[浏览全部会社](COMPANIES.md)**　·　**[查看曲目更新](UPDATES.md)**　·　**[下载 Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13.xlsx)**
+**[会社索引](COMPANIES.md)**　·　**[歌手索引](ARTISTS.md)**　·　**[查看曲目更新](UPDATES.md)**　·　**[下载 Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13-artists.xlsx)**
 
 ## 从一首歌开始
 
@@ -21,6 +21,12 @@
 | ONE ～輝く季節へ～ | Stay | [Tactics](tracks/08.md#c184) | [1921](https://y.qq.com/n/ryqq_v2/songDetail/003e3mxm2tK4QY) | [1896](https://music.163.com/#/song?id=692431) |
 
 点击平台栏中的序号即可打开对应单曲。两端的版本、曲名和播放权限可能有所不同。
+
+## 按歌手找歌
+
+[Duca](artists/01.md#a001)（79 首）　·　[霜月はるか](artists/01.md#a002)（60 首）　·　[茶太](artists/01.md#a003)（56 首）　·　[いとうかなこ](artists/01.md#a004)（49 首）　·　[橋本みゆき](artists/01.md#a005)（48 首）
+
+[查看全部 700 个歌手、组合及角色条目 →](ARTISTS.md)
 
 ## 会社目录
 

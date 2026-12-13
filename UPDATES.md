@@ -1,8 +1,10 @@
 # 曲目更新
 
-[首页](README.md) · [会社索引](COMPANIES.md) · [曲目更新](UPDATES.md) · [Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13.xlsx)
+[首页](README.md) · [会社索引](COMPANIES.md) · [歌手索引](ARTISTS.md) · [曲目更新](UPDATES.md) · [Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13-artists.xlsx)
 
 ## 2026 年 12 月 13 日
+
+新增[歌手索引](ARTISTS.md)，可查阅 700 个歌手、组合及角色条目，另有 34 个[其他署名](ARTISTS.md#others)。[新版 Excel](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13-artists.xlsx) 增加「歌手索引」和「歌手曲目」两页。
 
 首版[曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13.xlsx)收录 QQ 音乐 1,928 首、网易云音乐 1,903 首。可从[会社索引](COMPANIES.md)查找 191 个会社与品牌组的作品。
 
@@ -41,4 +43,4 @@
 
 QQ 音乐歌单共收录 1,904 首。
 
-[首页](README.md) · [会社索引](COMPANIES.md) · [曲目更新](UPDATES.md) · [Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13.xlsx)
+[首页](README.md) · [会社索引](COMPANIES.md) · [歌手索引](ARTISTS.md) · [曲目更新](UPDATES.md) · [Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13-artists.xlsx)

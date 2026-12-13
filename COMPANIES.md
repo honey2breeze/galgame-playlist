@@ -1,6 +1,6 @@
 # 会社索引
 
-[首页](README.md) · [会社索引](COMPANIES.md) · [曲目更新](UPDATES.md) · [Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13.xlsx)
+[首页](README.md) · [会社索引](COMPANIES.md) · [歌手索引](ARTISTS.md) · [曲目更新](UPDATES.md) · [Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13-artists.xlsx)
 
 共 191 个会社与品牌组。点击名称可直接跳转到所属曲目，数字为各平台的收录首数。
 
@@ -242,4 +242,4 @@
 | — | [会社待确认](tracks/08.md#c192) | 13 | 13 | — |
 | — | [其他作品](tracks/08.md#c193) | 1 | 1 | — |
 
-[首页](README.md) · [会社索引](COMPANIES.md) · [曲目更新](UPDATES.md) · [Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13.xlsx)
+[首页](README.md) · [会社索引](COMPANIES.md) · [歌手索引](ARTISTS.md) · [曲目更新](UPDATES.md) · [Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13-artists.xlsx)
