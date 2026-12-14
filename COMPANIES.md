@@ -1,8 +1,8 @@
 # 会社索引
 
-[首页](README.md) · [会社索引](COMPANIES.md) · [歌手索引](ARTISTS.md) · [曲目更新](UPDATES.md) · [下载 Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13-merged.xlsx)
+[首页](README.md) · [会社索引](COMPANIES.md) · [歌手索引](ARTISTS.md) · [曲目更新](UPDATES.md) · [下载 Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-14/galgame-tracks-2026-12-14.xlsx)
 
-共收录 **4,337 首**，涵盖 **531 个会社与品牌组**。点击会社名查看各部作品的歌曲。
+共收录 **4,289 首**，涵盖 **524 个会社与品牌组**。点击会社名查看各部作品的歌曲。
 
 ## 001–003
 
@@ -16,7 +16,7 @@
 
 | 顺位 | 会社与品牌组 | 曲目数 | 收录作品举例 |
 | ---: | --- | ---: | --- |
-| 4 | [Key](tracks/02.md#c004) | 117 | リトルバスターズ！、CLANNAD |
+| 4 | [Key](tracks/02.md#c004) | 116 | リトルバスターズ！、CLANNAD |
 | 5 | [AQUAPLUS+Leaf](tracks/02.md#c005) | 114 | WHITE ALBUM2、うたわれるもの |
 | 6 | [TYPE-MOON](tracks/02.md#c006) | 96 | Fate/stay night、月姫 |
 | 7 | [Yuzusoft](tracks/02.md#c007) | 79 | 千恋＊万花、喫茶ステラと死神の蝶 |
@@ -29,7 +29,7 @@
 | ---: | --- | ---: | --- |
 | 10 | [Frontwing](tracks/03.md#c010) | 69 | ISLAND、グリザイアの果実 |
 | 11 | [Lump of Sugar](tracks/03.md#c011) | 66 | いつか、届く、あの空に。、タユタマ 2 -you're the only one- |
-| 12 | [sprite+fairys](tracks/03.md#c012) | 56 | 蒼の彼方のフォーリズム、恋と選挙とチョコレート |
+| 12 | [sprite+fairys](tracks/03.md#c012) | 52 | 蒼の彼方のフォーリズム、恋と選挙とチョコレート |
 | 13 | [âge](tracks/03.md#c013) | 51 | マブラヴ、君が望む永遠 |
 | 14 | [AXL](tracks/03.md#c014) | 50 | 恋する乙女と守護の楯 The Code Name is "SHIELD 9"、Princess Frontier |
 | 15 | [Purple software](tracks/03.md#c015) | 50 | ハピメア、アオイトリ |
@@ -57,7 +57,7 @@
 | 32 | [FAVORITE](tracks/04.md#c032) | 33 | アストラエアの白き永遠、いろとりどりのセカイ |
 | 33 | [Kogado Studio](tracks/04.md#c033) | 32 | シンフォニック＝レイン、エンジェリック コンサート |
 
-## 034–054
+## 034–053
 
 | 顺位 | 会社与品牌组 | 曲目数 | 收录作品举例 |
 | ---: | --- | ---: | --- |
@@ -66,143 +66,143 @@
 | 36 | [CandySoft](tracks/05.md#c036) | 30 | 神様のしっぽ ～干支神さまたちの恩返し～、つよきす３学期 |
 | 37 | [Chuablesoft](tracks/05.md#c037) | 30 | あなたをオトコにしてあげる！、Sugar+Spice 2 |
 | 38 | [Parasol](tracks/05.md#c038) | 30 | 晴のちきっと菜の花びより、桜ひとひら恋もよう |
-| 39 | [Compile Heart](tracks/05.md#c039) | 29 | 超次元ゲイム ネプテューヌ、フェアリーフェンサー エフ |
-| 40 | [SkyFish](tracks/05.md#c040) | 29 | 夏色ラムネ、ボクのあまやかせいかつ－星湘町観光課、毎日えっちなロコドル活動！－ |
-| 41 | [HOOKSOFT](tracks/05.md#c041) | 28 | MeltyMoment ～メルティモーメント～、PriministAr |
-| 42 | [Liarsoft](tracks/05.md#c042) | 28 | 屋上の百合霊さん、瞬旭のティルヒア &#126;What a Beautiful Dawn&#126; |
-| 43 | [Madosoft](tracks/05.md#c043) | 28 | ハミダシクリエイティブ凸、ワガママハイスペック OC |
-| 44 | [PULLTOP](tracks/05.md#c044) | 28 | この大空に、翼をひろげて FLIGHT DIARY、遥かに仰ぎ、麗しの |
-| 45 | [minori](tracks/05.md#c045) | 27 | 夏空のペルセウス、トリノライン |
-| 46 | [ASa Project](tracks/05.md#c046) | 26 | ひとつ飛ばし恋愛、恋愛0キロメートル |
-| 47 | [light](tracks/05.md#c047) | 25 | Dies irae &#126;Acta est Fabula&#126;、R.U.R.U.R 〜ル・ル・ル・ル〜 このこのために、せめてきれいな星空を |
-| 48 | [0verflow](tracks/05.md#c048) | 24 | School Days、Cross Days |
-| 49 | [Lose](tracks/05.md#c049) | 24 | まいてつ Last Run!!、まいてつ |
-| 50 | [Atelier Kaguya](tracks/05.md#c050) | 22 | オレと彼女は主従なカンケイ、さくら色カルテット |
-| 51 | [Eroit](tracks/05.md#c051) | 22 | 人妻天国2 ～繁殖マンション、人妻の子宮を子種で満たす～、母感 ～義母さんの子宮は誰のモノ？～ |
-| 52 | [Innocent Grey](tracks/05.md#c052) | 22 | 天ノ少女、虚ノ少女 |
-| 53 | [Lass](tracks/05.md#c053) | 21 | 11eyes－罪と罰と贖いの少女－、迷える2人とセカイのすべて |
-| 54 | [Pajamas Soft](tracks/05.md#c054) | 21 | 夏の終わりのニルヴァーナ、プリズム☆ ま～じカル PRISM Generations！ |
+| 39 | [SkyFish](tracks/05.md#c039) | 29 | 夏色ラムネ、ボクのあまやかせいかつ－星湘町観光課、毎日えっちなロコドル活動！－ |
+| 40 | [HOOKSOFT](tracks/05.md#c040) | 28 | MeltyMoment ～メルティモーメント～、PriministAr |
+| 41 | [Liarsoft](tracks/05.md#c041) | 28 | 屋上の百合霊さん、瞬旭のティルヒア &#126;What a Beautiful Dawn&#126; |
+| 42 | [Madosoft](tracks/05.md#c042) | 28 | ハミダシクリエイティブ凸、ワガママハイスペック OC |
+| 43 | [PULLTOP](tracks/05.md#c043) | 28 | この大空に、翼をひろげて FLIGHT DIARY、遥かに仰ぎ、麗しの |
+| 44 | [minori](tracks/05.md#c044) | 27 | 夏空のペルセウス、トリノライン |
+| 45 | [ASa Project](tracks/05.md#c045) | 26 | ひとつ飛ばし恋愛、恋愛0キロメートル |
+| 46 | [light](tracks/05.md#c046) | 25 | Dies irae &#126;Acta est Fabula&#126;、R.U.R.U.R 〜ル・ル・ル・ル〜 このこのために、せめてきれいな星空を |
+| 47 | [0verflow](tracks/05.md#c047) | 24 | School Days、Cross Days |
+| 48 | [Lose](tracks/05.md#c048) | 24 | まいてつ Last Run!!、まいてつ |
+| 49 | [Atelier Kaguya](tracks/05.md#c049) | 22 | オレと彼女は主従なカンケイ、さくら色カルテット |
+| 50 | [Eroit](tracks/05.md#c050) | 22 | 人妻天国2 ～繁殖マンション、人妻の子宮を子種で満たす～、母感 ～義母さんの子宮は誰のモノ？～ |
+| 51 | [Innocent Grey](tracks/05.md#c051) | 22 | 天ノ少女、虚ノ少女 |
+| 52 | [Lass](tracks/05.md#c052) | 21 | 11eyes－罪と罰と贖いの少女－、迷える2人とセカイのすべて |
+| 53 | [Pajamas Soft](tracks/05.md#c053) | 21 | 夏の終わりのニルヴァーナ、プリズム☆ ま～じカル PRISM Generations！ |
 
-## 055–091
-
-| 顺位 | 会社与品牌组 | 曲目数 | 收录作品举例 |
-| ---: | --- | ---: | --- |
-| 55 | [SMEE](tracks/06.md#c055) | 20 | フレラバ、Making＊Lovers |
-| 56 | [Studio Ryokucha](tracks/06.md#c056) | 20 | 恋色空模様、片恋いの月 |
-| 57 | [Cabbage Soft](tracks/06.md#c057) | 19 | さくらの雲＊スカアレットの恋、あまいろショコラータ シリーズ（1〜3合輯） |
-| 58 | [Clochette](tracks/06.md#c058) | 19 | スズノネセブン！－Sweet Lovers’Concerto－、スズノネセブン！ |
-| 59 | [Escu:de](tracks/06.md#c059) | 19 | 姫と艶欲のインペリウム、悠刻のファムファタル |
-| 60 | [Laplacian](tracks/06.md#c060) | 18 | 白昼夢の青写真、未来ラジオと人工鳩 |
-| 61 | [BaseSon](tracks/06.md#c061) | 17 | 真・恋姫†無双～乙女繚乱☆三国志演義～、恋姫†無双～ドキッ★乙女だらけの三国志演義～ |
-| 62 | [FLAT](tracks/06.md#c062) | 17 | うたてめぐり、シークレットゲーム&#126;Killer Queen&#126; |
-| 63 | [KISS](tracks/06.md#c063) | 17 | カスタムオーダーメイド3D2、カスタムメイドオンライン |
-| 64 | [La'cryma+Hiyoko Soft](tracks/06.md#c064) | 17 | 消えた世界と月と少女、true tears |
-| 65 | [Princess Sugar](tracks/06.md#c065) | 17 | 姫と乙女のヤキモチＬＯＶＥ-きらめき夏物語！-、姫と乙女のヤキモチＬＯＶＥ |
-| 66 | [Applique](tracks/06.md#c066) | 16 | 花の野に咲くうたかたの、黄昏のシンセミア |
-| 67 | [Black Cyc](tracks/06.md#c067) | 16 | MinDeaD BlooD ～支配者の為の狂死曲～、夢幻廻廊2 ～螺旋～ |
-| 68 | [Caramel BOX](tracks/06.md#c068) | 16 | 終末少女幻想アリスマチック、処女はお姉さまに恋してる ～2人のエルダー～ |
-| 69 | [dualtail](tracks/06.md#c069) | 16 | VenusBlood -HYPNO-、ヴィーナスブラッド・ガイア |
-| 70 | [Akatsuki WORKS](tracks/06.md#c070) | 15 | スイセイギンカ、コミュ - 黒い竜と優しい王国 - |
-| 71 | [CRYSTALiA](tracks/06.md#c071) | 15 | 白刃きらめく恋しらべ、絆きらめく恋いろは |
-| 72 | [F&amp;C](tracks/06.md#c072) | 15 | Canvas3 ～白銀のポートレート～、ほしフル ～星藤学園天文同好会～ |
-| 73 | [Alicesoft](tracks/06.md#c073) | 14 | イブニクル、ぱすてるチャイムContinue |
-| 74 | [bootUP!](tracks/06.md#c074) | 14 | ははむす外伝 ～水晶の女王デルフィーナ～、ままはは2 |
-| 75 | [Eushully](tracks/06.md#c075) | 14 | 封緘のグラセスタ、天結いキャッスルマイスター |
-| 76 | [NEKO WORKs](tracks/06.md#c076) | 14 | ネコぱら、ネコぱら After ラ・ヴレ・ファミーユ |
-| 77 | [Princess Soft](tracks/06.md#c077) | 14 | SAKURA～雪月華～、Que～エンシェントリーフの妖精～ |
-| 78 | [Rosebleu](tracks/06.md#c078) | 14 | Stellar ☆ Theater、いんぴゅり -ヒトとアナタとアヤカシと- |
-| 79 | [AKABEiSOFT2](tracks/06.md#c079) | 13 | ぼくの一人戦争、G線上の魔王 |
-| 80 | [ROOT](tracks/06.md#c080) | 13 | 桃華月憚、PARA-SOL |
-| 81 | [130cm](tracks/06.md#c081) | 12 | 彼女たちの流儀、眠れる花は春をまつ。 -spring come- |
-| 82 | [Campus](tracks/06.md#c082) | 12 | アマアネ -My Sweet Sister-、フルウソ -Complete Four Seasons- |
-| 83 | [CLOCKUP](tracks/06.md#c083) | 12 | 黒の歌姫、euphoria |
-| 84 | [Debonosu Works](tracks/06.md#c084) | 12 | アヤカシ散華、神楽幻想譚 |
-| 85 | [Qruppo](tracks/06.md#c085) | 12 | 抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？、抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？ 2 |
-| 86 | [Us:track + Qoobrand + GLOVETY](tracks/06.md#c086) | 12 | 魔女こいにっき、恋×シンアイ彼女 |
-| 87 | [Aries](tracks/06.md#c087) | 11 | 俺の彼女のウラオモテ、スクランブル・ラバーズ |
-| 88 | [Astronauts Group](tracks/06.md#c088) | 11 | ダンジョン オブ レガリアス ～背徳の都イシュガリア～、塔の下のエクセルキトゥス |
-| 89 | [DeNA×KADOKAWA](tracks/06.md#c089) | 11 | 天華百剣 -斬- |
-| 90 | [Hulotte](tracks/06.md#c090) | 11 | 出会って5分は俺のもの！ 時間停止と不可避な運命、神頼みしすぎて俺の未来がヤバい。 |
-| 91 | [Ricotta](tracks/06.md#c091) | 11 | ワルキューレロマンツェ ～少女騎士物語～、プリンセスラバー！ |
-
-## 092–183
+## 054–090
 
 | 顺位 | 会社与品牌组 | 曲目数 | 收录作品举例 |
 | ---: | --- | ---: | --- |
-| 92 | [TinkerBell](tracks/07.md#c092) | 11 | せをはやみ。、母娘×シャッフル！～夏休み、Ｗ母娘のいちゃいちゃ包囲網～ |
-| 93 | [hibiki works](tracks/07.md#c093) | 10 | LOVELY×CATION、なちゅらるばけーしょん |
-| 94 | [Hiqo Soft](tracks/07.md#c094) | 10 | さくらさくら、よつのは |
-| 95 | [HuneX](tracks/07.md#c095) | 10 | スレッド カラーズ &#126;さよならの向こう側&#126;、BELIEVER! |
-| 96 | [OVERDRIVE](tracks/07.md#c096) | 10 | 電激ストライカー、エーデルワイス |
-| 97 | [RUNE](tracks/07.md#c097) | 10 | Ricotte ～アルペンブルの歌姫～、Fifth Aile～フィフスエイル～ |
-| 98 | [Selen](tracks/07.md#c098) | 10 | 真・燐月、借金姉妹 |
-| 99 | [Cotton Soft](tracks/07.md#c099) | 9 | 終わる世界とバースデイ、レコンキスタ |
-| 100 | [CYBIRD](tracks/07.md#c100) | 9 | イケメン戦国◆時をかける恋、イケメンヴィラン 闇夜にひらく悪の恋 |
-| 101 | [Eufonie](tracks/07.md#c101) | 9 | はにデビ！ Honey &amp; Devil、恋剣乙女 |
-| 102 | [HaccaWorks&#42;](tracks/07.md#c102) | 9 | 花帰葬 |
-| 103 | [mana](tracks/07.md#c103) | 9 | ましろサマー、ゆめいろアルエット！ |
-| 104 | [Studio Mebius](tracks/07.md#c104) | 9 | SIN 黒朱鷺色の少女、The God of Death |
-| 105 | [Syangrila](tracks/07.md#c105) | 9 | 暁の護衛、恋ではなく ―― It’s not love，but so where near. |
-| 106 | [Tactics](tracks/07.md#c106) | 9 | ONE ～輝く季節へ～、うにっち！ ～Weenie Witches～ |
-| 107 | [ApRicoT](tracks/07.md#c107) | 8 | メイプルカラーズHHH クラス全員俺の嫁！、なでしこドリップ |
-| 108 | [Broccoli](tracks/07.md#c108) | 8 | クロスワールド ～見知らぬ空のエターティア～、ブラックロビニア |
-| 109 | [Cabbit](tracks/07.md#c109) | 8 | 翠の海、鍵を隠したカゴのトリ-BIRD IN CAGE HIDING THE KEY- |
-| 110 | [Chien](tracks/07.md#c110) | 8 | 学園舞闘のフォークロア、よめはぴ～You Make Happy！～ |
-| 111 | [etude](tracks/07.md#c111) | 8 | そして明日の世界より―、七つのふしぎの終わるとき |
-| 112 | [Frill](tracks/07.md#c112) | 8 | 神待ちサナちゃん、円交少女２～ＪＫアイドル真鈴の場合～ |
-| 113 | [Nekobanana](tracks/07.md#c113) | 8 | Omegaの視界 1.シキのはじまり、鬼ン業　山阿誘魔性　九段坂怪奇叢書弐 |
-| 114 | [SILKY'S PLUS](tracks/07.md#c114) | 8 | 言の葉舞い散る夏の風鈴、ふゆから、くるる。 |
-| 115 | [Studio Miris](tracks/07.md#c115) | 8 | チュートリアルサマー、おめがねティーチャー Valentine Plan |
-| 116 | [3rdEye](tracks/07.md#c116) | 7 | ソーサリージョーカーズ、幻創のイデア～Oratorio Phantasm Historia～ |
-| 117 | [AKABEiSOFT3](tracks/07.md#c117) | 7 | 働くオトナの恋愛事情、できない私が、くり返す。 |
-| 118 | [GROOVER](tracks/07.md#c118) | 7 | グリーングリーン、グリーングリーン2 恋のスペシャルサマー |
-| 119 | [HARUKAZE](tracks/07.md#c119) | 7 | ノラと皇女と野良猫ハート、Monkeys!¡ |
-| 120 | [Red Entertainment](tracks/07.md#c120) | 7 | DesperaDrops、スカーレッドライダーゼクス STARDUST LOVERS |
-| 121 | [Sumikko Soft](tracks/07.md#c121) | 7 | なつくもゆるる、はるまで、くるる。 |
-| 122 | [Amagasa Higasa Jimusho](tracks/07.md#c122) | 6 | ヴィザルの日記、嘘つきナレットの優しい暗殺者 |
-| 123 | [Dandelion](tracks/07.md#c123) | 6 | たいせつなきみのために、ぼくにできるいちばんのこと、流星のアーカディア |
-| 124 | [Fizz](tracks/07.md#c124) | 6 | 朝凪のアクアノーツ、ノスフェラトゥのオモチャ☆彡 |
-| 125 | [Hiyoko Soft](tracks/07.md#c125) | 6 | あいこみゅ!! -IDOL Communication-、月染の枷鎖-the end of scarlet luna- |
-| 126 | [HL-Galgame](tracks/07.md#c126) | 6 | 三色絵恋 -Tricolour Lovestory- |
-| 127 | [ivory](tracks/07.md#c127) | 6 | MIND REAPER、とらいあんぐるハート3～Sweet Songs Forever～ |
-| 128 | [Libre](tracks/07.md#c128) | 6 | カミツレ ～7の二乗不思議～、りんかねーしょん☆新撰組っ！ |
-| 129 | [Mio](tracks/07.md#c129) | 6 | あさき、ゆめみし、クローバー図書館の住人たち |
-| 130 | [Noesis](tracks/07.md#c130) | 6 | 雨恋、ラブesエム |
-| 131 | [Studio e.go!](tracks/07.md#c131) | 6 | トキノ戦華、りとる・ピース vol.1 |
-| 132 | [Tail Wind](tracks/07.md#c132) | 6 | Trample on "Schatten!!" ～かげふみのうた～、剣乙女ノア |
-| 133 | [APPLE project](tracks/07.md#c133) | 5 | Stay. -Fragments of Memories-、天使のお仕事 -Their Wishes Afterward- |
-| 134 | [Bloom Handle](tracks/07.md#c134) | 5 | 秋のうららの～あかね色商店街～、波の間に間に～さざなみ診療所～ |
-| 135 | [C:drive.](tracks/07.md#c135) | 5 | ツゴウノイイアイドル、超催眠術学園 |
-| 136 | [Confiture Soft](tracks/07.md#c136) | 5 | 甘夏アドゥレセンス、ギャル×オタ　～織川きららはお世話したい～ |
-| 137 | [D.O.](tracks/07.md#c137) | 5 | 家族計画、加奈～いもうと～ |
-| 138 | [FlyingShine](tracks/07.md#c138) | 5 | CROSS†CHANNEL、夢見ヶ丘 |
-| 139 | [GLacé](tracks/07.md#c139) | 5 | Timepiece Ensemble、天ノ空レトロスペクト |
-| 140 | [HAMHAM-SOFT](tracks/07.md#c140) | 5 | Lowすぺっく!?～オレと年下妹（カノジョ）とせいきょーいく！～、ろーらいず!!! |
-| 141 | [Hearts](tracks/07.md#c141) | 5 | メルクリア ～水の都に恋の花束を～、ナツイロココロログ～Happy Summer～ |
-| 142 | [Lapis Lazuli](tracks/07.md#c142) | 5 | 十六夜のフォルトゥーナ、Areas～空に映すキミとのセカイ～ |
-| 143 | [Lillian](tracks/07.md#c143) | 5 | ティンクル☆くるせいだーす、ティンクル☆くるせいだーす -Passion Star Stream- |
-| 144 | [Meteor](tracks/07.md#c144) | 5 | Princess-Style、Marguerite Sphere -マーガレット スフィア- |
-| 145 | [mirai](tracks/07.md#c145) | 5 | 宿星のガールフレンド -the destiny star of girlfriend-、ハナヒメ＊アブソリュート！ |
-| 146 | [NanaWind](tracks/07.md#c146) | 5 | 白恋サクラ＊グラム、ALIA's CARNIVAL! |
-| 147 | [propeller](tracks/07.md#c147) | 5 | すきま桜とうその都会、きっと、澄みわたる朝色よりも、 |
-| 148 | [Silver Bullet](tracks/07.md#c148) | 5 | こんそめ！ ～combination somebody～、花鳥風月 ～恋ニヲチタル花園ノ姫～ |
-| 149 | [SukeraSparo](tracks/07.md#c149) | 5 | ことのはアムリラート、推しのラブより恋のラブ ～ラブ・オア・ダイ～ |
-| 150 | [Tamsoft](tracks/07.md#c150) | 5 | 閃乱カグラ -少女達の真影-、魔女になる。 |
-| 151 | [Terios](tracks/07.md#c151) | 5 | はっぴぃプリンセス、はっぴぃプリンセス～Another Fairytale～ |
-| 152 | [Tonkin House](tracks/07.md#c152) | 5 | D→A:WHITE、D→A:BLACK |
-| 153 | [Whitesoft](tracks/07.md#c153) | 5 | ギャングスタ・アルカディア ～ヒッパルコスの天使～、ギャングスタ・リパブリカ |
-| 154 | [Witch](tracks/07.md#c154) | 5 | 片翼の天使、つるぺた |
-| 155 | [Xuse](tracks/07.md#c155) | 5 | 聖なるかな外伝・精霊天翔 ～壊れゆく世界の少女たち～、聖なるかな スペシャルファンディスク |
-| 156 | [Applique -Imouto-](tracks/07.md#c156) | 4 | アルテミスブルー、オトミミ∞インフィニティー |
-| 157 | [BISHOP](tracks/07.md#c157) | 4 | 家属～母と姉妹の嬌声～、放課後3 ～狙われた純潔～ |
-| 158 | [Canvas+Garden](tracks/07.md#c158) | 4 | 恋ニ、甘味ヲソエテ２、恋ニ、甘味ヲソエテ |
-| 159 | [Ciel](tracks/07.md#c159) | 4 | フォルト!! |
-| 160 | [CROWD](tracks/07.md#c160) | 4 | 世界を征服するための、３つの方法、くのいちばんっ！ |
-| 161 | [honeybee](tracks/07.md#c161) | 4 | あやかしごはん ～おかわりっ！～、あやかしごはん |
-| 162 | [ichicolumn](tracks/07.md#c162) | 4 | エンケルトビレット、明治活劇 ハイカラ流星組 －成敗しませう、世直し稼業－ |
-| 163 | [LevoL](tracks/07.md#c163) | 4 | 11月のアルカディア |
-| 164 | [Lilac Soft](tracks/07.md#c164) | 4 | Re:Seven 僕が君に出来るコト、あの蒼い海より |
-| 165 | [Littlewitch](tracks/07.md#c165) | 4 | 少女魔法学 リトルウィッチロマネスク、シュガーコートフリークス |
+| 54 | [SMEE](tracks/06.md#c054) | 20 | フレラバ、Making＊Lovers |
+| 55 | [Studio Ryokucha](tracks/06.md#c055) | 20 | 恋色空模様、片恋いの月 |
+| 56 | [Cabbage Soft](tracks/06.md#c056) | 19 | さくらの雲＊スカアレットの恋、あまいろショコラータ シリーズ（1〜3合輯） |
+| 57 | [Clochette](tracks/06.md#c057) | 19 | スズノネセブン！－Sweet Lovers’Concerto－、スズノネセブン！ |
+| 58 | [Escu:de](tracks/06.md#c058) | 19 | 姫と艶欲のインペリウム、悠刻のファムファタル |
+| 59 | [Laplacian](tracks/06.md#c059) | 18 | 白昼夢の青写真、未来ラジオと人工鳩 |
+| 60 | [BaseSon](tracks/06.md#c060) | 17 | 真・恋姫†無双～乙女繚乱☆三国志演義～、恋姫†無双～ドキッ★乙女だらけの三国志演義～ |
+| 61 | [FLAT](tracks/06.md#c061) | 17 | うたてめぐり、シークレットゲーム&#126;Killer Queen&#126; |
+| 62 | [KISS](tracks/06.md#c062) | 17 | カスタムオーダーメイド3D2、カスタムメイドオンライン |
+| 63 | [La'cryma+Hiyoko Soft](tracks/06.md#c063) | 17 | 消えた世界と月と少女、true tears |
+| 64 | [Princess Sugar](tracks/06.md#c064) | 17 | 姫と乙女のヤキモチＬＯＶＥ-きらめき夏物語！-、姫と乙女のヤキモチＬＯＶＥ |
+| 65 | [Applique](tracks/06.md#c065) | 16 | 花の野に咲くうたかたの、黄昏のシンセミア |
+| 66 | [Black Cyc](tracks/06.md#c066) | 16 | MinDeaD BlooD ～支配者の為の狂死曲～、夢幻廻廊2 ～螺旋～ |
+| 67 | [Caramel BOX](tracks/06.md#c067) | 16 | 終末少女幻想アリスマチック、処女はお姉さまに恋してる ～2人のエルダー～ |
+| 68 | [dualtail](tracks/06.md#c068) | 16 | VenusBlood -HYPNO-、ヴィーナスブラッド・ガイア |
+| 69 | [Akatsuki WORKS](tracks/06.md#c069) | 15 | スイセイギンカ、コミュ - 黒い竜と優しい王国 - |
+| 70 | [CRYSTALiA](tracks/06.md#c070) | 15 | 白刃きらめく恋しらべ、絆きらめく恋いろは |
+| 71 | [F&amp;C](tracks/06.md#c071) | 15 | Canvas3 ～白銀のポートレート～、ほしフル ～星藤学園天文同好会～ |
+| 72 | [Alicesoft](tracks/06.md#c072) | 14 | イブニクル、ぱすてるチャイムContinue |
+| 73 | [bootUP!](tracks/06.md#c073) | 14 | ははむす外伝 ～水晶の女王デルフィーナ～、ままはは2 |
+| 74 | [Eushully](tracks/06.md#c074) | 14 | 封緘のグラセスタ、天結いキャッスルマイスター |
+| 75 | [NEKO WORKs](tracks/06.md#c075) | 14 | ネコぱら、ネコぱら After ラ・ヴレ・ファミーユ |
+| 76 | [Princess Soft](tracks/06.md#c076) | 14 | SAKURA～雪月華～、Que～エンシェントリーフの妖精～ |
+| 77 | [Rosebleu](tracks/06.md#c077) | 14 | Stellar ☆ Theater、いんぴゅり -ヒトとアナタとアヤカシと- |
+| 78 | [AKABEiSOFT2](tracks/06.md#c078) | 13 | ぼくの一人戦争、G線上の魔王 |
+| 79 | [ROOT](tracks/06.md#c079) | 13 | 桃華月憚、PARA-SOL |
+| 80 | [130cm](tracks/06.md#c080) | 12 | 彼女たちの流儀、眠れる花は春をまつ。 -spring come- |
+| 81 | [Campus](tracks/06.md#c081) | 12 | アマアネ -My Sweet Sister-、フルウソ -Complete Four Seasons- |
+| 82 | [CLOCKUP](tracks/06.md#c082) | 12 | 黒の歌姫、euphoria |
+| 83 | [Debonosu Works](tracks/06.md#c083) | 12 | アヤカシ散華、神楽幻想譚 |
+| 84 | [Qruppo](tracks/06.md#c084) | 12 | 抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？、抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？ 2 |
+| 85 | [Us:track + Qoobrand + GLOVETY](tracks/06.md#c085) | 12 | 魔女こいにっき、恋×シンアイ彼女 |
+| 86 | [Aries](tracks/06.md#c086) | 11 | 俺の彼女のウラオモテ、スクランブル・ラバーズ |
+| 87 | [Astronauts Group](tracks/06.md#c087) | 11 | ダンジョン オブ レガリアス ～背徳の都イシュガリア～、塔の下のエクセルキトゥス |
+| 88 | [DeNA×KADOKAWA](tracks/06.md#c088) | 11 | 天華百剣 -斬- |
+| 89 | [Hulotte](tracks/06.md#c089) | 11 | 出会って5分は俺のもの！ 時間停止と不可避な運命、神頼みしすぎて俺の未来がヤバい。 |
+| 90 | [Ricotta](tracks/06.md#c090) | 11 | ワルキューレロマンツェ ～少女騎士物語～、プリンセスラバー！ |
+
+## 091–179
+
+| 顺位 | 会社与品牌组 | 曲目数 | 收录作品举例 |
+| ---: | --- | ---: | --- |
+| 91 | [TinkerBell](tracks/07.md#c091) | 11 | せをはやみ。、母娘×シャッフル！～夏休み、Ｗ母娘のいちゃいちゃ包囲網～ |
+| 92 | [hibiki works](tracks/07.md#c092) | 10 | LOVELY×CATION、なちゅらるばけーしょん |
+| 93 | [Hiqo Soft](tracks/07.md#c093) | 10 | さくらさくら、よつのは |
+| 94 | [HuneX](tracks/07.md#c094) | 10 | スレッド カラーズ &#126;さよならの向こう側&#126;、BELIEVER! |
+| 95 | [OVERDRIVE](tracks/07.md#c095) | 10 | 電激ストライカー、エーデルワイス |
+| 96 | [RUNE](tracks/07.md#c096) | 10 | Ricotte ～アルペンブルの歌姫～、Fifth Aile～フィフスエイル～ |
+| 97 | [Selen](tracks/07.md#c097) | 10 | 真・燐月、借金姉妹 |
+| 98 | [Cotton Soft](tracks/07.md#c098) | 9 | 終わる世界とバースデイ、レコンキスタ |
+| 99 | [CYBIRD](tracks/07.md#c099) | 9 | イケメン戦国◆時をかける恋、イケメンヴィラン 闇夜にひらく悪の恋 |
+| 100 | [Eufonie](tracks/07.md#c100) | 9 | はにデビ！ Honey &amp; Devil、恋剣乙女 |
+| 101 | [HaccaWorks&#42;](tracks/07.md#c101) | 9 | 花帰葬 |
+| 102 | [mana](tracks/07.md#c102) | 9 | ましろサマー、ゆめいろアルエット！ |
+| 103 | [Studio Mebius](tracks/07.md#c103) | 9 | SIN 黒朱鷺色の少女、The God of Death |
+| 104 | [Syangrila](tracks/07.md#c104) | 9 | 暁の護衛、恋ではなく ―― It’s not love，but so where near. |
+| 105 | [Tactics](tracks/07.md#c105) | 9 | ONE ～輝く季節へ～、うにっち！ ～Weenie Witches～ |
+| 106 | [ApRicoT](tracks/07.md#c106) | 8 | メイプルカラーズHHH クラス全員俺の嫁！、なでしこドリップ |
+| 107 | [Broccoli](tracks/07.md#c107) | 8 | クロスワールド ～見知らぬ空のエターティア～、ブラックロビニア |
+| 108 | [Cabbit](tracks/07.md#c108) | 8 | 翠の海、鍵を隠したカゴのトリ-BIRD IN CAGE HIDING THE KEY- |
+| 109 | [Chien](tracks/07.md#c109) | 8 | 学園舞闘のフォークロア、よめはぴ～You Make Happy！～ |
+| 110 | [etude](tracks/07.md#c110) | 8 | そして明日の世界より―、七つのふしぎの終わるとき |
+| 111 | [Frill](tracks/07.md#c111) | 8 | 神待ちサナちゃん、円交少女２～ＪＫアイドル真鈴の場合～ |
+| 112 | [Nekobanana](tracks/07.md#c112) | 8 | Omegaの視界 1.シキのはじまり、鬼ン業　山阿誘魔性　九段坂怪奇叢書弐 |
+| 113 | [SILKY'S PLUS](tracks/07.md#c113) | 8 | 言の葉舞い散る夏の風鈴、ふゆから、くるる。 |
+| 114 | [Studio Miris](tracks/07.md#c114) | 8 | チュートリアルサマー、おめがねティーチャー Valentine Plan |
+| 115 | [3rdEye](tracks/07.md#c115) | 7 | ソーサリージョーカーズ、幻創のイデア～Oratorio Phantasm Historia～ |
+| 116 | [AKABEiSOFT3](tracks/07.md#c116) | 7 | 働くオトナの恋愛事情、できない私が、くり返す。 |
+| 117 | [GROOVER](tracks/07.md#c117) | 7 | グリーングリーン、グリーングリーン2 恋のスペシャルサマー |
+| 118 | [HARUKAZE](tracks/07.md#c118) | 7 | ノラと皇女と野良猫ハート、Monkeys!¡ |
+| 119 | [Red Entertainment](tracks/07.md#c119) | 7 | DesperaDrops、スカーレッドライダーゼクス STARDUST LOVERS |
+| 120 | [Sumikko Soft](tracks/07.md#c120) | 7 | なつくもゆるる、はるまで、くるる。 |
+| 121 | [Amagasa Higasa Jimusho](tracks/07.md#c121) | 6 | ヴィザルの日記、嘘つきナレットの優しい暗殺者 |
+| 122 | [Dandelion](tracks/07.md#c122) | 6 | たいせつなきみのために、ぼくにできるいちばんのこと、流星のアーカディア |
+| 123 | [Fizz](tracks/07.md#c123) | 6 | 朝凪のアクアノーツ、ノスフェラトゥのオモチャ☆彡 |
+| 124 | [Hiyoko Soft](tracks/07.md#c124) | 6 | あいこみゅ!! -IDOL Communication-、月染の枷鎖-the end of scarlet luna- |
+| 125 | [HL-Galgame](tracks/07.md#c125) | 6 | 三色絵恋 -Tricolour Lovestory- |
+| 126 | [ivory](tracks/07.md#c126) | 6 | MIND REAPER、とらいあんぐるハート3～Sweet Songs Forever～ |
+| 127 | [Libre](tracks/07.md#c127) | 6 | カミツレ ～7の二乗不思議～、りんかねーしょん☆新撰組っ！ |
+| 128 | [Mio](tracks/07.md#c128) | 6 | あさき、ゆめみし、クローバー図書館の住人たち |
+| 129 | [Noesis](tracks/07.md#c129) | 6 | 雨恋、ラブesエム |
+| 130 | [Studio e.go!](tracks/07.md#c130) | 6 | トキノ戦華、りとる・ピース vol.1 |
+| 131 | [Tail Wind](tracks/07.md#c131) | 6 | Trample on "Schatten!!" ～かげふみのうた～、剣乙女ノア |
+| 132 | [APPLE project](tracks/07.md#c132) | 5 | Stay. -Fragments of Memories-、天使のお仕事 -Their Wishes Afterward- |
+| 133 | [Bloom Handle](tracks/07.md#c133) | 5 | 秋のうららの～あかね色商店街～、波の間に間に～さざなみ診療所～ |
+| 134 | [C:drive.](tracks/07.md#c134) | 5 | ツゴウノイイアイドル、超催眠術学園 |
+| 135 | [Confiture Soft](tracks/07.md#c135) | 5 | 甘夏アドゥレセンス、ギャル×オタ　～織川きららはお世話したい～ |
+| 136 | [D.O.](tracks/07.md#c136) | 5 | 家族計画、加奈～いもうと～ |
+| 137 | [FlyingShine](tracks/07.md#c137) | 5 | CROSS†CHANNEL、夢見ヶ丘 |
+| 138 | [GLacé](tracks/07.md#c138) | 5 | Timepiece Ensemble、天ノ空レトロスペクト |
+| 139 | [HAMHAM-SOFT](tracks/07.md#c139) | 5 | Lowすぺっく!?～オレと年下妹（カノジョ）とせいきょーいく！～、ろーらいず!!! |
+| 140 | [Hearts](tracks/07.md#c140) | 5 | メルクリア ～水の都に恋の花束を～、ナツイロココロログ～Happy Summer～ |
+| 141 | [Lapis Lazuli](tracks/07.md#c141) | 5 | 十六夜のフォルトゥーナ、Areas～空に映すキミとのセカイ～ |
+| 142 | [Lillian](tracks/07.md#c142) | 5 | ティンクル☆くるせいだーす、ティンクル☆くるせいだーす -Passion Star Stream- |
+| 143 | [Meteor](tracks/07.md#c143) | 5 | Princess-Style、Marguerite Sphere -マーガレット スフィア- |
+| 144 | [mirai](tracks/07.md#c144) | 5 | 宿星のガールフレンド -the destiny star of girlfriend-、ハナヒメ＊アブソリュート！ |
+| 145 | [NanaWind](tracks/07.md#c145) | 5 | 白恋サクラ＊グラム、ALIA's CARNIVAL! |
+| 146 | [propeller](tracks/07.md#c146) | 5 | すきま桜とうその都会、きっと、澄みわたる朝色よりも、 |
+| 147 | [Silver Bullet](tracks/07.md#c147) | 5 | こんそめ！ ～combination somebody～、花鳥風月 ～恋ニヲチタル花園ノ姫～ |
+| 148 | [SukeraSparo](tracks/07.md#c148) | 5 | ことのはアムリラート、推しのラブより恋のラブ ～ラブ・オア・ダイ～ |
+| 149 | [Tamsoft](tracks/07.md#c149) | 5 | 閃乱カグラ -少女達の真影-、魔女になる。 |
+| 150 | [Terios](tracks/07.md#c150) | 5 | はっぴぃプリンセス、はっぴぃプリンセス～Another Fairytale～ |
+| 151 | [Tonkin House](tracks/07.md#c151) | 5 | D→A:WHITE、D→A:BLACK |
+| 152 | [Whitesoft](tracks/07.md#c152) | 5 | ギャングスタ・アルカディア ～ヒッパルコスの天使～、ギャングスタ・リパブリカ |
+| 153 | [Witch](tracks/07.md#c153) | 5 | 片翼の天使、つるぺた |
+| 154 | [Xuse](tracks/07.md#c154) | 5 | 聖なるかな外伝・精霊天翔 ～壊れゆく世界の少女たち～、聖なるかな スペシャルファンディスク |
+| 155 | [Applique -Imouto-](tracks/07.md#c155) | 4 | アルテミスブルー、オトミミ∞インフィニティー |
+| 156 | [BISHOP](tracks/07.md#c156) | 4 | 家属～母と姉妹の嬌声～、放課後3 ～狙われた純潔～ |
+| 157 | [Canvas+Garden](tracks/07.md#c157) | 4 | 恋ニ、甘味ヲソエテ２、恋ニ、甘味ヲソエテ |
+| 158 | [Ciel](tracks/07.md#c158) | 4 | フォルト!! |
+| 159 | [CROWD](tracks/07.md#c159) | 4 | 世界を征服するための、３つの方法、くのいちばんっ！ |
+| 160 | [honeybee](tracks/07.md#c160) | 4 | あやかしごはん ～おかわりっ！～、あやかしごはん |
+| 161 | [ichicolumn](tracks/07.md#c161) | 4 | エンケルトビレット、明治活劇 ハイカラ流星組 －成敗しませう、世直し稼業－ |
+| 162 | [LevoL](tracks/07.md#c162) | 4 | 11月のアルカディア |
+| 163 | [Lilac Soft](tracks/07.md#c163) | 4 | Re:Seven 僕が君に出来るコト、あの蒼い海より |
+| 164 | [Littlewitch](tracks/07.md#c164) | 4 | 少女魔法学 リトルウィッチロマネスク、シュガーコートフリークス |
+| 165 | [MAGES. + Team GrisGris](tracks/07.md#c165) | 4 | コープスパーティー BLOOD DRIVE、コープスパーティー -THE ANTHOLOGY- サチコの恋愛遊戯♥Hysteric Birthday 2U |
 | 166 | [MintCUBE](tracks/07.md#c166) | 4 | 勇者と魔王と、魔女のカフェ、人気声優のつくりかた |
 | 167 | [Orthros](tracks/07.md#c167) | 4 | ツヴァイトリガー |
 | 168 | [Petit Reve](tracks/07.md#c168) | 4 | Goes!、爽海バッカニアーズ! |
@@ -217,35 +217,35 @@
 | 177 | [UNDEAD](tracks/07.md#c177) | 4 | Sweet Room～ふたりだけの秘密の甘い空間～、メトラセ～ドキらぶ☆新婚委員会～ |
 | 178 | [Yatagarasu](tracks/07.md#c178) | 4 | 古色迷宮輪舞曲  ～HISTOIRE DE DESTIN～、テンタクルロード －我が手に堕ちよ勇壮なる乙女－ |
 | 179 | [-atled- Seisaku Iinkai](tracks/07.md#c179) | 3 | -atled- |
-| 180 | [Abhar](tracks/07.md#c180) | 3 | 水平線まで何マイル？ - Deep Blue Sky ＆ Pure White Wings - |
-| 181 | [Actress](tracks/07.md#c181) | 3 | ピンポンぱんつ！ ～湯河原学園 美少女☆温泉卓球部～、BIN★CANダーリン |
-| 182 | [Ankh](tracks/07.md#c182) | 3 | ぽっと -Rondo for Dears-、MOZU |
-| 183 | [Arc System Works](tracks/07.md#c183) | 3 | XBLAZE LOST:MEMORIES、BLAZBLUE CHRONOPHANTASMA |
 
-## 184–531
+## 180–524
 
 | 顺位 | 会社与品牌组 | 曲目数 | 收录作品举例 |
 | ---: | --- | ---: | --- |
+| 180 | [Abhar](tracks/08.md#c180) | 3 | 水平線まで何マイル？ - Deep Blue Sky ＆ Pure White Wings - |
+| 181 | [Actress](tracks/08.md#c181) | 3 | ピンポンぱんつ！ ～湯河原学園 美少女☆温泉卓球部～、BIN★CANダーリン |
+| 182 | [Ankh](tracks/08.md#c182) | 3 | ぽっと -Rondo for Dears-、MOZU |
+| 183 | [Arc System Works](tracks/08.md#c183) | 3 | XBLAZE LOST:MEMORIES、BLAZBLUE CHRONOPHANTASMA |
 | 184 | [Blue Gale](tracks/08.md#c184) | 3 | なつドキッ！、パパドキッ！ ～パパが大好きだけど、家族だから問題ないよね！～ |
 | 185 | [Bug System](tracks/08.md#c185) | 3 | 真愛の百合は赤く染まる、死に逝く君、館に芽吹く憎悪 |
 | 186 | [Cage](tracks/08.md#c186) | 3 | 夢姿 ～ゆめのすがた～、幽冥－カクリヨ－ |
 | 187 | [Carriere](tracks/08.md#c187) | 3 | 初恋撫子（こいおとめ）、桜華 |
 | 188 | [COLOPL](tracks/08.md#c188) | 3 | 夏音 -Ring-、バトルガール ハイスクール |
-| 189 | [Concerto](tracks/08.md#c189) | 3 | 朧小町 |
-| 190 | [Design Factory](tracks/08.md#c190) | 3 | 女子高生 GAME'S-HIGH!!、天空断罪 スケルターヘブン |
-| 191 | [Emu](tracks/08.md#c191) | 3 | うたう♪タンブリング・ダイス、Blue-Sky-Blue【s】－空を舞う翼－ |
-| 192 | [Galette](tracks/08.md#c192) | 3 | お兄ちゃんティーチャー ～秘密の授業を希望します！～、お兄ちゃんシェアリング |
-| 193 | [Gesen 18](tracks/08.md#c193) | 3 | 三極姫4 ～天華繚乱 天命の恋絵巻～、三極姫3 ～天下新生～ |
-| 194 | [Gindokei](tracks/08.md#c194) | 3 | おたく☆まっしぐら、がくと！ |
-| 195 | [Hayashigumi](tracks/08.md#c195) | 3 | ぎりギリLOVE、和姦家族 |
-| 196 | [HERMIT](tracks/08.md#c196) | 3 | 世界でいちばんNG（だめ）な恋、Folklore Jam |
-| 197 | [inre](tracks/08.md#c197) | 3 | ChuSinGura 46+1、ChuSingura 46+1 武士の鼓動 |
-| 198 | [Kuzuryuu](tracks/08.md#c198) | 3 | 死妹人形、英才狂育 |
-| 199 | [LiLiM DARKNESS](tracks/08.md#c199) | 3 | Memory Blue、White Blue |
-| 200 | [Limited company PalmTree](tracks/08.md#c200) | 3 | CROSS FIRE、Witch's Slave～ワタシの脚をお舐め～ |
-| 201 | [LoveMatic](tracks/08.md#c201) | 3 | 恋と恋するユートピア |
-| 202 | [Lune](tracks/08.md#c202) | 3 | 巨乳くのいち・朱雀 ～触手・潮吹き責め～、恥辱の女騎士「オークの出来そこないである貴様なんかに、この私が……!!」 |
-| 203 | [MAGES. + Team GrisGris](tracks/08.md#c203) | 3 | コープスパーティー -THE ANTHOLOGY- サチコの恋愛遊戯♥Hysteric Birthday 2U、コープスパーティー ブックオブシャドウズ |
+| 189 | [Compile Heart](tracks/08.md#c189) | 3 | フェアリーフェンサー エフ |
+| 190 | [Concerto](tracks/08.md#c190) | 3 | 朧小町 |
+| 191 | [Design Factory](tracks/08.md#c191) | 3 | 女子高生 GAME'S-HIGH!!、天空断罪 スケルターヘブン |
+| 192 | [Emu](tracks/08.md#c192) | 3 | うたう♪タンブリング・ダイス、Blue-Sky-Blue【s】－空を舞う翼－ |
+| 193 | [Galette](tracks/08.md#c193) | 3 | お兄ちゃんティーチャー ～秘密の授業を希望します！～、お兄ちゃんシェアリング |
+| 194 | [Gesen 18](tracks/08.md#c194) | 3 | 三極姫4 ～天華繚乱 天命の恋絵巻～、三極姫3 ～天下新生～ |
+| 195 | [Gindokei](tracks/08.md#c195) | 3 | おたく☆まっしぐら、がくと！ |
+| 196 | [Hayashigumi](tracks/08.md#c196) | 3 | ぎりギリLOVE、和姦家族 |
+| 197 | [HERMIT](tracks/08.md#c197) | 3 | 世界でいちばんNG（だめ）な恋、Folklore Jam |
+| 198 | [inre](tracks/08.md#c198) | 3 | ChuSinGura 46+1、ChuSingura 46+1 武士の鼓動 |
+| 199 | [Kuzuryuu](tracks/08.md#c199) | 3 | 死妹人形、英才狂育 |
+| 200 | [LiLiM DARKNESS](tracks/08.md#c200) | 3 | Memory Blue、White Blue |
+| 201 | [Limited company PalmTree](tracks/08.md#c201) | 3 | CROSS FIRE、Witch's Slave～ワタシの脚をお舐め～ |
+| 202 | [LoveMatic](tracks/08.md#c202) | 3 | 恋と恋するユートピア |
+| 203 | [Lune](tracks/08.md#c203) | 3 | 巨乳くのいち・朱雀 ～触手・潮吹き責め～、恥辱の女騎士「オークの出来そこないである貴様なんかに、この私が……!!」 |
 | 204 | [Marron](tracks/08.md#c204) | 3 | 秋桜の空に、ひまわりのチャペルできみと |
 | 205 | [Minato Soft](tracks/08.md#c205) | 3 | 真剣で私に恋しなさい！S、真剣で私に恋しなさい！ |
 | 206 | [Nippon Ichi Software](tracks/08.md#c206) | 3 | 特殊報道部、流行り神2 警視庁怪異事件ファイル |
@@ -346,240 +346,232 @@
 | 301 | [Recette](tracks/08.md#c301) | 2 | しゅがてん！-sugarfull tempering- |
 | 302 | [Regulus](tracks/08.md#c302) | 2 | 1/7の魔法使い |
 | 303 | [Rejet](tracks/08.md#c303) | 2 | TOKYOヤマノテBOYS SUPER MINT DISC |
-| 304 | [Sanrio](tracks/08.md#c304) | 2 | SHOW BY ROCK!! |
-| 305 | [SEVEN WONDER](tracks/08.md#c305) | 2 | ひめごとユニオン ～We are in the springtime of life!～ |
-| 306 | [Shizuku Gumi](tracks/08.md#c306) | 2 | モナリザカルトガーデン、永久皇帝少女 ～島の魔法使い編～ |
-| 307 | [Shoujobyou](tracks/08.md#c307) | 2 | Fake/ever since |
-| 308 | [Silky's Connect](tracks/08.md#c308) | 2 | ホームメイドスイートピー |
-| 309 | [SILKY'S PLUS WASABI](tracks/08.md#c309) | 2 | きまぐれテンプテーション |
-| 310 | [Sincere](tracks/08.md#c310) | 2 | シンシア ～Sincerely to You～ |
-| 311 | [Soiree](tracks/08.md#c311) | 2 | サルテ |
-| 312 | [Star Link](tracks/08.md#c312) | 2 | ひとゆめ -Autumnal Equinox Story- |
-| 313 | [Straight](tracks/08.md#c313) | 2 | 君がため、恋し乱れし月の華 |
-| 314 | [Strawberry&#42;Maiden](tracks/08.md#c314) | 2 | プリティ☆ウィッチ☆アカデミー！ |
-| 315 | [Sweet Basil](tracks/08.md#c315) | 2 | Snow Drop |
-| 316 | [TABINOMICHI](tracks/08.md#c316) | 2 | シロナガス島への帰還 |
-| 317 | [Talestune](tracks/08.md#c317) | 2 | ルーデシア Spidering with Scraping、収穫の十二月～冬～ |
-| 318 | [Tama-Soft](tracks/08.md#c318) | 2 | LOST CHILD、世界ノ全テ |
-| 319 | [Tanuki Soft](tracks/08.md#c319) | 2 | お兄ちゃん大好き！、小女ラムネ |
-| 320 | [TEXT. + WIZARDSOFT + Nippon Ichi Software](tracks/08.md#c320) | 2 | セカンドノベル ～彼女の夏、15分の記憶～ |
-| 321 | [Tinkle Position](tracks/08.md#c321) | 2 | お兄ちゃん、キッスの準備はまだですか？  エッチの準備もまだですか？、お兄ちゃん、キッスの準備はまだですか？ |
-| 322 | [TOUCHABLE](tracks/08.md#c322) | 2 | 魔法少女マナ |
-| 323 | [Tsukasa](tracks/08.md#c323) | 2 | Eternal Sky～悠久の空の彼方～ |
-| 324 | [WendyBell](tracks/08.md#c324) | 2 | 続・悦楽の胤、エッチから恋を引いても、友達にさえなれない。 |
-| 325 | [Whale](tracks/08.md#c325) | 2 | 俺の彼女はヒトでなし |
-| 326 | [WHEEL](tracks/08.md#c326) | 2 | 第二音楽室へようこそっ!! |
-| 327 | [Yumemisou](tracks/08.md#c327) | 2 | りりかる!、ふぁみりあ - Ｆａｍｉ：Ｌｉａｒ？ |
-| 328 | [Yurin Yurin](tracks/08.md#c328) | 2 | その花びらにくちづけを 白雪の騎士 |
-| 329 | [ZERO](tracks/08.md#c329) | 2 | 魔法使いのタマゴ、いたいけな彼女 |
-| 330 | [Abogado Powers](tracks/08.md#c330) | 1 | D+VINE&#91;LUV&#93; |
-| 331 | [Acacia](tracks/08.md#c331) | 1 | 魔法少女ノ魔女裁判 |
-| 332 | [ACQUIRE](tracks/08.md#c332) | 1 | Hookah Haze |
-| 333 | [Act-Zero](tracks/08.md#c333) | 1 | ZODIAC-前編- |
-| 334 | [aias](tracks/08.md#c334) | 1 | STAIRS～夏のちょっと前～ |
-| 335 | [AIL &#91;Team Riva&#93;](tracks/08.md#c335) | 1 | 真・瑠璃色の雪 ～ふりむけば隣に～ |
-| 336 | [Aino+Links](tracks/08.md#c336) | 1 | 創作彼女の恋愛公式 |
-| 337 | [Alchemist + SUCCESS](tracks/08.md#c337) | 1 | のーふぇいと！～only the power of will～ |
-| 338 | [ALMA](tracks/08.md#c338) | 1 | キミとボクとエデンの林檎 |
-| 339 | [Amanoha](tracks/08.md#c339) | 1 | 1分の2恋ゴコロ |
-| 340 | [AQ Interactive](tracks/08.md#c340) | 1 | ひぐらしの哭く頃に 雀 |
-| 341 | [Aromarie](tracks/08.md#c341) | 1 | 蝶の毒 華の鎖 |
-| 342 | [AsicxArt](tracks/08.md#c342) | 1 | 茸茸便利店 |
-| 343 | [Athena](tracks/08.md#c343) | 1 | Angel Guard |
-| 344 | [ATLUS](tracks/08.md#c344) | 1 | 幻影異聞録♯FE |
-| 345 | [Authoring Heaven](tracks/08.md#c345) | 1 | The ガッツ！3～山でガッツ！～ |
-| 346 | [Axis](tracks/08.md#c346) | 1 | くるくるくーる |
-| 347 | [AyPio](tracks/08.md#c347) | 1 | 注射器2 |
-| 348 | [Azarashi Soft + Lump of Sugar](tracks/08.md#c348) | 1 | きら☆かの |
-| 349 | [Azurite](tracks/08.md#c349) | 1 | タマユラミライ |
-| 350 | [BellyBell](tracks/08.md#c350) | 1 | アイコン |
-| 351 | [BLACK CROWN](tracks/08.md#c351) | 1 | 悪魔王子と操り人形 |
-| 352 | [Blank Note](tracks/08.md#c352) | 1 | ひまわり |
-| 353 | [Blue Impact](tracks/08.md#c353) | 1 | Angel's Feather -琥珀の瞳- |
-| 354 | [Bottomless](tracks/08.md#c354) | 1 | おまかせ！とらぶる天使（エンジェル） |
-| 355 | [Brownie](tracks/08.md#c355) | 1 | DAWN＊SLAVE2 ～紅の刹那・純白の刻～ |
-| 356 | [Bushiroad](tracks/08.md#c356) | 1 | 探偵オペラ ミルキィホームズ |
-| 357 | [Cadath](tracks/08.md#c357) | 1 | 奴令嬢 |
-| 358 | [CALIGULA](tracks/08.md#c358) | 1 | 真説 猟奇の檻 |
-| 359 | [Casino](tracks/08.md#c359) | 1 | タイムカプセル ～禍～ |
-| 360 | [Cassiopeia](tracks/08.md#c360) | 1 | げきたま！ ～青陵学園演劇部～ |
-| 361 | [Chariot](tracks/08.md#c361) | 1 | 処女と魔王とタクティクス |
-| 362 | [CHARON](tracks/08.md#c362) | 1 | ヨナヨナ |
-| 363 | [Child Dream](tracks/08.md#c363) | 1 | 人形の傷跡 |
-| 364 | [Cinematograph](tracks/08.md#c364) | 1 | イノセントバレット -the false world- |
-| 365 | [Clip☆Craft](tracks/08.md#c365) | 1 | ユニオリズム・カルテット A3-DAYS |
-| 366 | [CLOCKUP team.ANISE](tracks/08.md#c366) | 1 | 凌辱学園長／奴隷倶楽部～読心調教録～ |
-| 367 | [COMPILE HEART + Tamsoft](tracks/08.md#c367) | 1 | たっち、しよっ！ ～Love Application～ |
-| 368 | [COSMIC CUTE](tracks/08.md#c368) | 1 | グリムガーデンの少女 |
-| 369 | [Crime](tracks/08.md#c369) | 1 | とおりゃんせ |
-| 370 | [Custom Software](tracks/08.md#c370) | 1 | ゆ・う・え・ん・ち |
-| 371 | [Daiginjou](tracks/08.md#c371) | 1 | 奴隷市場 |
-| 372 | [Data East + Sakata SAS](tracks/08.md#c372) | 1 | REVIVE... ～蘇生～ |
-| 373 | [Design Factory + Idea Factory + Lupinus](tracks/08.md#c373) | 1 | マジてん 〜マジで天使を作ってみた〜 |
-| 374 | [Doors](tracks/08.md#c374) | 1 | Heart of Hearts |
-| 375 | [DreamSoft](tracks/08.md#c375) | 1 | North Wind |
-| 376 | [Dress](tracks/08.md#c376) | 1 | innocent world |
-| 377 | [e-Erekiteru](tracks/08.md#c377) | 1 | 水素～1/2の奇蹟～ |
-| 378 | [EFFORDOM SOFT](tracks/08.md#c378) | 1 | 恋騎士 Purely☆Kiss |
-| 379 | [Effordom Soft Crown](tracks/08.md#c379) | 1 | 夢か現かマトリョーシカ |
-| 380 | [Enterbrain!](tracks/08.md#c380) | 1 | 華アワセ |
-| 381 | [ENTERGRAM](tracks/08.md#c381) | 1 | 制服カノジョ |
-| 382 | [ENTERGRAM + 07th Expansion](tracks/08.md#c382) | 1 | 幻想牢獄のカレイドスコープ |
-| 383 | [Erogos](tracks/08.md#c383) | 1 | まほ☆たまシリーズ ～スク水編～ |
-| 384 | [Escape Software](tracks/08.md#c384) | 1 | Nightmare 4.1 |
-| 385 | [ESQUADRA + IzanagiGames + G.rev + Active Gaming Media](tracks/08.md#c385) | 1 | 冤罪執行遊戯ユルキル |
-| 386 | [Etoiles](tracks/08.md#c386) | 1 | Elle:PrieR ～しあわせの欠片をさがして～ |
-| 387 | [evee](tracks/08.md#c387) | 1 | LOVE×EVOLUTION |
-| 388 | [Ex-One](tracks/08.md#c388) | 1 | 真夏の夜の雪物語 -MIDSUMMER SNOW NIGHT- |
-| 389 | [Experience](tracks/08.md#c389) | 1 | レイギガント |
-| 390 | [eye★phon](tracks/08.md#c390) | 1 | つい・ゆり ～おかあさんにはナイショだよ～ |
-| 391 | [First Regrets](tracks/08.md#c391) | 1 | 君が見せた笑顔 - The love illusion in summer - |
-| 392 | [FlyingShine Black](tracks/08.md#c392) | 1 | ココロノ |
-| 393 | [FOG](tracks/08.md#c393) | 1 | 夢想灯籠 |
-| 394 | [g-clef](tracks/08.md#c394) | 1 | Silvern ～銀の月、迷いの森～ |
-| 395 | [G.J?](tracks/08.md#c395) | 1 | 七人のオンラインゲーマーズ～オフライン～ |
-| 396 | [Gash](tracks/08.md#c396) | 1 | 令嬢の監獄 |
-| 397 | [Genkakudou](tracks/08.md#c397) | 1 | サイミンZ |
-| 398 | [Glasses!](tracks/08.md#c398) | 1 | Miniature Cast |
-| 399 | [Gravity](tracks/08.md#c399) | 1 | ラグナロクオンライン |
-| 400 | [GRISEDGE](tracks/08.md#c400) | 1 | Galtia |
-| 401 | [GungHo](tracks/08.md#c401) | 1 | ニンジャラ |
-| 402 | [Gust](tracks/08.md#c402) | 1 | メルルのアトリエ ～アーランドの錬金術士3～ |
-| 403 | [H.I. design office](tracks/08.md#c403) | 1 | HOLY BREAKER! -THE WITCH BETRAYED BLUE MOON WICCA.- |
-| 404 | [HEADLOCK](tracks/08.md#c404) | 1 | エミル・クロニクル・オンライン |
-| 405 | [Hecate](tracks/08.md#c405) | 1 | お姫様は、ぱんてられお |
-| 406 | [Home Security Company](tracks/08.md#c406) | 1 | Colors/Forest |
-| 407 | [IMAGE CRAFT](tracks/08.md#c407) | 1 | 淫妹BABY |
-| 408 | [Image-Works](tracks/08.md#c408) | 1 | BLACK GATE　-姦淫の学園- |
-| 409 | [iMel](tracks/08.md#c409) | 1 | たねつみの歌 |
-| 410 | [IMPACT](tracks/08.md#c410) | 1 | 恋愛リプレイ |
-| 411 | [Interheart Glossy](tracks/08.md#c411) | 1 | はらかつ！～気になるあの子と子作りエッチ～ |
-| 412 | [INTI CREATES](tracks/08.md#c412) | 1 | ぎゃる☆がん2 |
-| 413 | [Iris](tracks/08.md#c413) | 1 | 闇色のスノードロップス |
-| 414 | [Jewelry](tracks/08.md#c414) | 1 | パールな気分で～明日に向かって歩こう～ |
-| 415 | [Jirai Soft](tracks/08.md#c415) | 1 | 追奏のオーグメント |
-| 416 | [KAI](tracks/08.md#c416) | 1 | PENDULUM |
-| 417 | [Kakusan Fuudou](tracks/08.md#c417) | 1 | ヤミコト |
-| 418 | [KAMITSUBAKI STORY R&amp;D DIV](tracks/08.md#c418) | 1 | 神椿學園新聞部 |
-| 419 | [kate](tracks/08.md#c419) | 1 | 恋はもふもふ！ラブ・ミー・テディ |
-| 420 | [Kiss next team BOTTOMLESS](tracks/08.md#c420) | 1 | 忍ちっく☆はぁと |
-| 421 | [KONAMI](tracks/08.md#c421) | 1 | ときめきメモリアルドラマシリーズ Vol.2 彩のラブソング |
-| 422 | [lapin](tracks/08.md#c422) | 1 | invisible sign -イス- |
-| 423 | [LIFE0](tracks/08.md#c423) | 1 | Dreamin' Her -僕は、彼女の夢を見る。- |
-| 424 | [LiLiM](tracks/08.md#c424) | 1 | あい☆きゃん |
-| 425 | [Lilith](tracks/08.md#c425) | 1 | ポヨポヨおっぱいさま～ |
-| 426 | [Lime](tracks/08.md#c426) | 1 | ノストラダムスに聞いてみろ♪ |
-| 427 | [Little Princess](tracks/08.md#c427) | 1 | 夏いろペンギン |
-| 428 | [Love In Space](tracks/08.md#c428) | 1 | Sunrider Legends Tactics |
-| 429 | [Lupinus](tracks/08.md#c429) | 1 | ハチミツ乙女blossomdays |
-| 430 | [Maid meets Cat](tracks/08.md#c430) | 1 | L@VE ONCE |
-| 431 | [MariaCrown](tracks/08.md#c431) | 1 | 吉原彼岸花 |
-| 432 | [Marine](tracks/08.md#c432) | 1 | おっぱい学園マーチングバンド部！ ～発情ハメ撮り活動日誌～ |
-| 433 | [Matchasoft](tracks/08.md#c433) | 1 | Hard Work |
-| 434 | [Matsuri Kikaku](tracks/08.md#c434) | 1 | 悪注入-君に捧げる悪意の魂- |
-| 435 | [Media.Vision](tracks/08.md#c435) | 1 | シャイニング・レゾナンス |
-| 436 | [Milk Pai](tracks/08.md#c436) | 1 | Iカップ母乳看護婦 ～乳フェチ・乳吸い編～ |
-| 437 | [Minato Carnival](tracks/08.md#c437) | 1 | 辻堂さんのバージンロード |
-| 438 | [Mithril Software](tracks/08.md#c438) | 1 | らぶ魔女！ |
-| 439 | [MOON GODDESS](tracks/08.md#c439) | 1 | マイペットイリヤ |
-| 440 | [Muffin](tracks/08.md#c440) | 1 | はるかどらいぶ！ |
-| 441 | [Mukiryokukan.](tracks/08.md#c441) | 1 | Normalize Human Communication |
-| 442 | [Navel + Lime](tracks/08.md#c442) | 1 | ね～PON？×らいPON！ |
-| 443 | [ninetail](tracks/08.md#c443) | 1 | 機械仕掛けのイヴ ～Dea Ex Machina～ |
-| 444 | [Nippon Cultural Broadcasting Extend](tracks/08.md#c444) | 1 | ハイリゲンシュタットの歌 |
-| 445 | [Nonono Tsuushin](tracks/08.md#c445) | 1 | 落日 |
-| 446 | [ocelot](tracks/08.md#c446) | 1 | デモンパラサイト～悪魔のような天使の彼女～ |
-| 447 | [Octave](tracks/08.md#c447) | 1 | Relict～トキの忘れもの～ |
-| 448 | [Pajamas Soft + Cabbit + SkyFish + POISON EXTASY](tracks/08.md#c448) | 1 | らぶ♥らぶ♥らいふ ～お嬢様７人とラブラブハーレム生活～ |
-| 449 | [Petit Ferret](tracks/08.md#c449) | 1 | ぽぽたん |
-| 450 | [Phi Age](tracks/08.md#c450) | 1 | シェイプシフター |
-| 451 | [Pianissimo](tracks/08.md#c451) | 1 | にゃんにゃこにゃん |
-| 452 | [Pink Chuchu](tracks/08.md#c452) | 1 | 百五十年目の魔法使い |
-| 453 | [Pink Question](tracks/08.md#c453) | 1 | 姫∽神1／2 |
-| 454 | [PL+US](tracks/08.md#c454) | 1 | TRICOLORE -トリコロール- |
-| 455 | [Project L.A + UnicoЯn](tracks/08.md#c455) | 1 | 聖鍵遣いの命題 |
-| 456 | [Pure Wish](tracks/08.md#c456) | 1 | Song of Memories |
-| 457 | [Pureworks](tracks/08.md#c457) | 1 | ホワイトウィングス |
-| 458 | [Quince Soft + Lump of Sugar](tracks/08.md#c458) | 1 | あにまる☆ぱにっく |
-| 459 | [Raccoon](tracks/08.md#c459) | 1 | こいじばし |
-| 460 | [Radi](tracks/08.md#c460) | 1 | オレ様ティーチャー～復讐教師のWebカウンセリング～ |
-| 461 | [RaSeN](tracks/08.md#c461) | 1 | Cafe AQUA |
-| 462 | [Red Entertainment + Hudson Soft + SEGA](tracks/08.md#c462) | 1 | 北へ。White Illumination |
-| 463 | [Rejet + HuneX](tracks/08.md#c463) | 1 | Lucian Bee's: Resurrection Supernova |
-| 464 | [Reon](tracks/08.md#c464) | 1 | 愛サレるームメイト |
-| 465 | [riffraff](tracks/08.md#c465) | 1 | 恋愛家庭教師ルルミ★Coordinate！ |
-| 466 | [Rose Liese](tracks/08.md#c466) | 1 | Strawberry Feels |
-| 467 | [Ruby Party](tracks/08.md#c467) | 1 | 遙かなる時空の中で |
-| 468 | [RusK](tracks/08.md#c468) | 1 | Aster |
-| 469 | [rúf](tracks/08.md#c469) | 1 | つくとり |
-| 470 | [Sail-ring on](tracks/08.md#c470) | 1 | ROUDSTROY |
-| 471 | [Sammy](tracks/08.md#c471) | 1 | 快盗天使ツインエンジェル ～そして神話の乙女たち～ |
-| 472 | [Satomi Shiba](tracks/08.md#c472) | 1 | 送電塔のミメイ |
-| 473 | [SCORE &#91;Shukoa!&#93;](tracks/08.md#c473) | 1 | おキツネSummer ～夏合宿女の子付き～ |
-| 474 | [SEACOXX](tracks/08.md#c474) | 1 | ゾンビのあふれた世界で俺だけが襲われない vol.3 |
-| 475 | [seal-QUALIA](tracks/08.md#c475) | 1 | あまたらすリドルスター |
-| 476 | [Shelf](tracks/08.md#c476) | 1 | かぎろひ～勺景～ |
-| 477 | [Shiratamaco](tracks/08.md#c477) | 1 | 星空鉄道とシロの旅 |
-| 478 | [Silksoft](tracks/08.md#c478) | 1 | Distance -ディスタンス- |
-| 479 | [Sirius](tracks/08.md#c479) | 1 | まいにち好きして |
-| 480 | [skysphere](tracks/08.md#c480) | 1 | 翼をください |
-| 481 | [smart](tracks/08.md#c481) | 1 | フォーチュンクッキー |
-| 482 | [Smile Senki](tracks/08.md#c482) | 1 | 誰が殺したコマドリを |
-| 483 | [SofthouseChara](tracks/08.md#c483) | 1 | アウトベジタブルズ |
-| 484 | [SofthouseChara + KarinProject](tracks/08.md#c484) | 1 | 巣作りカリンちゃん |
-| 485 | [Sony Music Entertainment](tracks/08.md#c485) | 1 | めぐり愛して |
-| 486 | [SORAHANE](tracks/08.md#c486) | 1 | AQUA |
-| 487 | [Spray](tracks/08.md#c487) | 1 | 罪ナル螺旋ノ檻 -Whispers of Iscariot- |
-| 488 | [SQUEEZ](tracks/08.md#c488) | 1 | 凌辱制服女学園～恥蜜に濡れた制服～ |
-| 489 | [StarLight Marry](tracks/08.md#c489) | 1 | 悠久幻想曲 2nd Album |
-| 490 | [Steroider](tracks/08.md#c490) | 1 | LOVEPOTION SIXTYNINE |
-| 491 | [STREGA](tracks/08.md#c491) | 1 | 木洩れ陽のノスタルジーカ -Raggio di sole nostalgico- |
-| 492 | [Studio Blanket](tracks/08.md#c492) | 1 | ゆめみがちーく！ |
-| 493 | [Studio Ciao](tracks/08.md#c493) | 1 | 水の都の洋菓子店 |
-| 494 | [Studio KUMASAN](tracks/08.md#c494) | 1 | ティンクルスターナイツ |
-| 495 | [Studio Ring](tracks/08.md#c495) | 1 | すぱっちゅ！～如何に私がはきものを愛するようになったのか～ |
-| 496 | [Studio Élan](tracks/08.md#c496) | 1 | A Tithe in Blood |
-| 497 | [Sugar and Rockets + Production I.G](tracks/08.md#c497) | 1 | 季節を抱きしめて |
-| 498 | [Sugar House](tracks/08.md#c498) | 1 | おとなり恋戦争！ |
-| 499 | [Sugar Pot](tracks/08.md#c499) | 1 | ツクモノツキ |
-| 500 | [Surf](tracks/08.md#c500) | 1 | 凌辱★家族システム |
-| 501 | [Sweetlight](tracks/08.md#c501) | 1 | BRAVA!! |
-| 502 | [Symphony](tracks/08.md#c502) | 1 | Tiara |
-| 503 | [SYRUP -Many Milk-](tracks/08.md#c503) | 1 | 狙われた女神天使エンゼルティアー ～守った人間達に裏切られて～ |
-| 504 | [SystemSoft Alpha](tracks/08.md#c504) | 1 | 出撃！！乙女たちの戦場2～天翔ける衝撃の絆～ |
-| 505 | [Takumi](tracks/08.md#c505) | 1 | 私は私のまま、誰にでも変われる |
-| 506 | [Takuyo](tracks/08.md#c506) | 1 | 怪盗アプリコット |
-| 507 | [Talisman](tracks/08.md#c507) | 1 | Blaze of Destiny |
-| 508 | [tangentθ](tracks/08.md#c508) | 1 | ボクとセカイのユークリッド |
-| 509 | [Team Doramusuco](tracks/08.md#c509) | 1 | ドヴォルザークの休日 |
-| 510 | [Team GrisGris](tracks/08.md#c510) | 1 | コープスパーティーⅡ Darkness Distortion |
-| 511 | [Team It's Mint](tracks/08.md#c511) | 1 | ガチ乙女クインテット |
-| 512 | [Tenshindou](tracks/08.md#c512) | 1 | Stay With… ～カレンがくれた季節～ |
-| 513 | [The Lotus](tracks/08.md#c513) | 1 | 空色の風琴 |
-| 514 | [Tiger Soft](tracks/08.md#c514) | 1 | むすんで、ひらいて |
-| 515 | [Tiny Bell](tracks/08.md#c515) | 1 | 閉じたセカイのトリコロニー |
-| 516 | [Totometori](tracks/08.md#c516) | 1 | プトリカ 1st.cut:The Reason She Must Perish |
-| 517 | [Triangle](tracks/08.md#c517) | 1 | セイクリッドグラウンド |
-| 518 | [TrymenT](tracks/08.md#c518) | 1 | TrymenT ―今を変えたいと願うあなたへ― AlphA |
-| 519 | [TRYSET](tracks/08.md#c519) | 1 | Myつま |
-| 520 | [Undel](tracks/08.md#c520) | 1 | るるるとささらの先生☆教えて～ボクは女のお坊っちゃま～ |
-| 521 | [Vridge](tracks/08.md#c521) | 1 | 此花2 〜届かないレクイエム〜 |
-| 522 | [Waffle](tracks/08.md#c522) | 1 | 故郷の詩 |
-| 523 | [Will Tame](tracks/08.md#c523) | 1 | 人妻戦士フェリア |
-| 524 | [Winters](tracks/08.md#c524) | 1 | KISS×600 管理人さんのポニーテール |
-| 525 | [Wizet](tracks/08.md#c525) | 1 | メイプルストーリー |
-| 526 | [Wonder Fool](tracks/08.md#c526) | 1 | 純情化憐フリークス！ |
-| 527 | [WSS playground + Xemono](tracks/08.md#c527) | 1 | NEEDY GIRL OVERDOSE |
-| 528 | [You &amp; I](tracks/08.md#c528) | 1 | Angel Egg |
-| 529 | [Yui Koubou](tracks/08.md#c529) | 1 | ゆうれいは同居人！？ |
-| 530 | [ZyX](tracks/08.md#c530) | 1 | 雷の戦士ライディIII ～逆襲の邪神官～ |
-| 531 | [éstciel + HuneX](tracks/08.md#c531) | 1 | カレイドイヴ |
+| 304 | [SEVEN WONDER](tracks/08.md#c304) | 2 | ひめごとユニオン ～We are in the springtime of life!～ |
+| 305 | [Shizuku Gumi](tracks/08.md#c305) | 2 | モナリザカルトガーデン、永久皇帝少女 ～島の魔法使い編～ |
+| 306 | [Shoujobyou](tracks/08.md#c306) | 2 | Fake/ever since |
+| 307 | [Silky's Connect](tracks/08.md#c307) | 2 | ホームメイドスイートピー |
+| 308 | [SILKY'S PLUS WASABI](tracks/08.md#c308) | 2 | きまぐれテンプテーション |
+| 309 | [Sincere](tracks/08.md#c309) | 2 | シンシア ～Sincerely to You～ |
+| 310 | [Soiree](tracks/08.md#c310) | 2 | サルテ |
+| 311 | [Star Link](tracks/08.md#c311) | 2 | ひとゆめ -Autumnal Equinox Story- |
+| 312 | [Straight](tracks/08.md#c312) | 2 | 君がため、恋し乱れし月の華 |
+| 313 | [Strawberry&#42;Maiden](tracks/08.md#c313) | 2 | プリティ☆ウィッチ☆アカデミー！ |
+| 314 | [Sweet Basil](tracks/08.md#c314) | 2 | Snow Drop |
+| 315 | [TABINOMICHI](tracks/08.md#c315) | 2 | シロナガス島への帰還 |
+| 316 | [Talestune](tracks/08.md#c316) | 2 | ルーデシア Spidering with Scraping、収穫の十二月～冬～ |
+| 317 | [Tama-Soft](tracks/08.md#c317) | 2 | LOST CHILD、世界ノ全テ |
+| 318 | [Tanuki Soft](tracks/08.md#c318) | 2 | お兄ちゃん大好き！、小女ラムネ |
+| 319 | [TEXT. + WIZARDSOFT + Nippon Ichi Software](tracks/08.md#c319) | 2 | セカンドノベル ～彼女の夏、15分の記憶～ |
+| 320 | [Tinkle Position](tracks/08.md#c320) | 2 | お兄ちゃん、キッスの準備はまだですか？  エッチの準備もまだですか？、お兄ちゃん、キッスの準備はまだですか？ |
+| 321 | [TOUCHABLE](tracks/08.md#c321) | 2 | 魔法少女マナ |
+| 322 | [Tsukasa](tracks/08.md#c322) | 2 | Eternal Sky～悠久の空の彼方～ |
+| 323 | [WendyBell](tracks/08.md#c323) | 2 | 続・悦楽の胤、エッチから恋を引いても、友達にさえなれない。 |
+| 324 | [Whale](tracks/08.md#c324) | 2 | 俺の彼女はヒトでなし |
+| 325 | [WHEEL](tracks/08.md#c325) | 2 | 第二音楽室へようこそっ!! |
+| 326 | [Yumemisou](tracks/08.md#c326) | 2 | りりかる!、ふぁみりあ - Ｆａｍｉ：Ｌｉａｒ？ |
+| 327 | [Yurin Yurin](tracks/08.md#c327) | 2 | その花びらにくちづけを 白雪の騎士 |
+| 328 | [ZERO](tracks/08.md#c328) | 2 | 魔法使いのタマゴ、いたいけな彼女 |
+| 329 | [Abogado Powers](tracks/08.md#c329) | 1 | D+VINE&#91;LUV&#93; |
+| 330 | [Acacia](tracks/08.md#c330) | 1 | 魔法少女ノ魔女裁判 |
+| 331 | [ACQUIRE](tracks/08.md#c331) | 1 | Hookah Haze |
+| 332 | [Act-Zero](tracks/08.md#c332) | 1 | ZODIAC-前編- |
+| 333 | [aias](tracks/08.md#c333) | 1 | STAIRS～夏のちょっと前～ |
+| 334 | [AIL &#91;Team Riva&#93;](tracks/08.md#c334) | 1 | 真・瑠璃色の雪 ～ふりむけば隣に～ |
+| 335 | [Aino+Links](tracks/08.md#c335) | 1 | 創作彼女の恋愛公式 |
+| 336 | [Alchemist + SUCCESS](tracks/08.md#c336) | 1 | のーふぇいと！～only the power of will～ |
+| 337 | [ALMA](tracks/08.md#c337) | 1 | キミとボクとエデンの林檎 |
+| 338 | [Amanoha](tracks/08.md#c338) | 1 | 1分の2恋ゴコロ |
+| 339 | [AQ Interactive](tracks/08.md#c339) | 1 | ひぐらしの哭く頃に 雀 |
+| 340 | [Aromarie](tracks/08.md#c340) | 1 | 蝶の毒 華の鎖 |
+| 341 | [AsicxArt](tracks/08.md#c341) | 1 | 茸茸便利店 |
+| 342 | [Athena](tracks/08.md#c342) | 1 | Angel Guard |
+| 343 | [Authoring Heaven](tracks/08.md#c343) | 1 | The ガッツ！3～山でガッツ！～ |
+| 344 | [Axis](tracks/08.md#c344) | 1 | くるくるくーる |
+| 345 | [AyPio](tracks/08.md#c345) | 1 | 注射器2 |
+| 346 | [Azarashi Soft + Lump of Sugar](tracks/08.md#c346) | 1 | きら☆かの |
+| 347 | [Azurite](tracks/08.md#c347) | 1 | タマユラミライ |
+| 348 | [BellyBell](tracks/08.md#c348) | 1 | アイコン |
+| 349 | [BLACK CROWN](tracks/08.md#c349) | 1 | 悪魔王子と操り人形 |
+| 350 | [Blank Note](tracks/08.md#c350) | 1 | ひまわり |
+| 351 | [Blue Impact](tracks/08.md#c351) | 1 | Angel's Feather -琥珀の瞳- |
+| 352 | [Bottomless](tracks/08.md#c352) | 1 | おまかせ！とらぶる天使（エンジェル） |
+| 353 | [Brownie](tracks/08.md#c353) | 1 | DAWN＊SLAVE2 ～紅の刹那・純白の刻～ |
+| 354 | [Bushiroad](tracks/08.md#c354) | 1 | 探偵オペラ ミルキィホームズ |
+| 355 | [Cadath](tracks/08.md#c355) | 1 | 奴令嬢 |
+| 356 | [CALIGULA](tracks/08.md#c356) | 1 | 真説 猟奇の檻 |
+| 357 | [Casino](tracks/08.md#c357) | 1 | タイムカプセル ～禍～ |
+| 358 | [Cassiopeia](tracks/08.md#c358) | 1 | げきたま！ ～青陵学園演劇部～ |
+| 359 | [Chariot](tracks/08.md#c359) | 1 | 処女と魔王とタクティクス |
+| 360 | [CHARON](tracks/08.md#c360) | 1 | ヨナヨナ |
+| 361 | [Child Dream](tracks/08.md#c361) | 1 | 人形の傷跡 |
+| 362 | [Cinematograph](tracks/08.md#c362) | 1 | イノセントバレット -the false world- |
+| 363 | [Clip☆Craft](tracks/08.md#c363) | 1 | ユニオリズム・カルテット A3-DAYS |
+| 364 | [CLOCKUP team.ANISE](tracks/08.md#c364) | 1 | 凌辱学園長／奴隷倶楽部～読心調教録～ |
+| 365 | [COMPILE HEART + Tamsoft](tracks/08.md#c365) | 1 | たっち、しよっ！ ～Love Application～ |
+| 366 | [COSMIC CUTE](tracks/08.md#c366) | 1 | グリムガーデンの少女 |
+| 367 | [Crime](tracks/08.md#c367) | 1 | とおりゃんせ |
+| 368 | [Custom Software](tracks/08.md#c368) | 1 | ゆ・う・え・ん・ち |
+| 369 | [Daiginjou](tracks/08.md#c369) | 1 | 奴隷市場 |
+| 370 | [Data East + Sakata SAS](tracks/08.md#c370) | 1 | REVIVE... ～蘇生～ |
+| 371 | [Design Factory + Idea Factory + Lupinus](tracks/08.md#c371) | 1 | マジてん 〜マジで天使を作ってみた〜 |
+| 372 | [Doors](tracks/08.md#c372) | 1 | Heart of Hearts |
+| 373 | [DreamSoft](tracks/08.md#c373) | 1 | North Wind |
+| 374 | [Dress](tracks/08.md#c374) | 1 | innocent world |
+| 375 | [e-Erekiteru](tracks/08.md#c375) | 1 | 水素～1/2の奇蹟～ |
+| 376 | [EFFORDOM SOFT](tracks/08.md#c376) | 1 | 恋騎士 Purely☆Kiss |
+| 377 | [Effordom Soft Crown](tracks/08.md#c377) | 1 | 夢か現かマトリョーシカ |
+| 378 | [Enterbrain!](tracks/08.md#c378) | 1 | 華アワセ |
+| 379 | [ENTERGRAM](tracks/08.md#c379) | 1 | 制服カノジョ |
+| 380 | [ENTERGRAM + 07th Expansion](tracks/08.md#c380) | 1 | 幻想牢獄のカレイドスコープ |
+| 381 | [Erogos](tracks/08.md#c381) | 1 | まほ☆たまシリーズ ～スク水編～ |
+| 382 | [Escape Software](tracks/08.md#c382) | 1 | Nightmare 4.1 |
+| 383 | [ESQUADRA + IzanagiGames + G.rev + Active Gaming Media](tracks/08.md#c383) | 1 | 冤罪執行遊戯ユルキル |
+| 384 | [Etoiles](tracks/08.md#c384) | 1 | Elle:PrieR ～しあわせの欠片をさがして～ |
+| 385 | [evee](tracks/08.md#c385) | 1 | LOVE×EVOLUTION |
+| 386 | [Ex-One](tracks/08.md#c386) | 1 | 真夏の夜の雪物語 -MIDSUMMER SNOW NIGHT- |
+| 387 | [Experience](tracks/08.md#c387) | 1 | レイギガント |
+| 388 | [eye★phon](tracks/08.md#c388) | 1 | つい・ゆり ～おかあさんにはナイショだよ～ |
+| 389 | [First Regrets](tracks/08.md#c389) | 1 | 君が見せた笑顔 - The love illusion in summer - |
+| 390 | [FlyingShine Black](tracks/08.md#c390) | 1 | ココロノ |
+| 391 | [FOG](tracks/08.md#c391) | 1 | 夢想灯籠 |
+| 392 | [g-clef](tracks/08.md#c392) | 1 | Silvern ～銀の月、迷いの森～ |
+| 393 | [G.J?](tracks/08.md#c393) | 1 | 七人のオンラインゲーマーズ～オフライン～ |
+| 394 | [Gash](tracks/08.md#c394) | 1 | 令嬢の監獄 |
+| 395 | [Genkakudou](tracks/08.md#c395) | 1 | サイミンZ |
+| 396 | [Glasses!](tracks/08.md#c396) | 1 | Miniature Cast |
+| 397 | [GRISEDGE](tracks/08.md#c397) | 1 | Galtia |
+| 398 | [H.I. design office](tracks/08.md#c398) | 1 | HOLY BREAKER! -THE WITCH BETRAYED BLUE MOON WICCA.- |
+| 399 | [Hecate](tracks/08.md#c399) | 1 | お姫様は、ぱんてられお |
+| 400 | [Home Security Company](tracks/08.md#c400) | 1 | Colors/Forest |
+| 401 | [IMAGE CRAFT](tracks/08.md#c401) | 1 | 淫妹BABY |
+| 402 | [Image-Works](tracks/08.md#c402) | 1 | BLACK GATE　-姦淫の学園- |
+| 403 | [iMel](tracks/08.md#c403) | 1 | たねつみの歌 |
+| 404 | [IMPACT](tracks/08.md#c404) | 1 | 恋愛リプレイ |
+| 405 | [Interheart Glossy](tracks/08.md#c405) | 1 | はらかつ！～気になるあの子と子作りエッチ～ |
+| 406 | [INTI CREATES](tracks/08.md#c406) | 1 | ぎゃる☆がん2 |
+| 407 | [Iris](tracks/08.md#c407) | 1 | 闇色のスノードロップス |
+| 408 | [Jewelry](tracks/08.md#c408) | 1 | パールな気分で～明日に向かって歩こう～ |
+| 409 | [Jirai Soft](tracks/08.md#c409) | 1 | 追奏のオーグメント |
+| 410 | [KAI](tracks/08.md#c410) | 1 | PENDULUM |
+| 411 | [Kakusan Fuudou](tracks/08.md#c411) | 1 | ヤミコト |
+| 412 | [KAMITSUBAKI STORY R&amp;D DIV](tracks/08.md#c412) | 1 | 神椿學園新聞部 |
+| 413 | [kate](tracks/08.md#c413) | 1 | 恋はもふもふ！ラブ・ミー・テディ |
+| 414 | [Kiss next team BOTTOMLESS](tracks/08.md#c414) | 1 | 忍ちっく☆はぁと |
+| 415 | [KONAMI](tracks/08.md#c415) | 1 | ときめきメモリアルドラマシリーズ Vol.2 彩のラブソング |
+| 416 | [lapin](tracks/08.md#c416) | 1 | invisible sign -イス- |
+| 417 | [LIFE0](tracks/08.md#c417) | 1 | Dreamin' Her -僕は、彼女の夢を見る。- |
+| 418 | [LiLiM](tracks/08.md#c418) | 1 | あい☆きゃん |
+| 419 | [Lilith](tracks/08.md#c419) | 1 | ポヨポヨおっぱいさま～ |
+| 420 | [Lime](tracks/08.md#c420) | 1 | ノストラダムスに聞いてみろ♪ |
+| 421 | [Little Princess](tracks/08.md#c421) | 1 | 夏いろペンギン |
+| 422 | [Love In Space](tracks/08.md#c422) | 1 | Sunrider Legends Tactics |
+| 423 | [Lupinus](tracks/08.md#c423) | 1 | ハチミツ乙女blossomdays |
+| 424 | [Maid meets Cat](tracks/08.md#c424) | 1 | L@VE ONCE |
+| 425 | [MariaCrown](tracks/08.md#c425) | 1 | 吉原彼岸花 |
+| 426 | [Marine](tracks/08.md#c426) | 1 | おっぱい学園マーチングバンド部！ ～発情ハメ撮り活動日誌～ |
+| 427 | [Matchasoft](tracks/08.md#c427) | 1 | Hard Work |
+| 428 | [Matsuri Kikaku](tracks/08.md#c428) | 1 | 悪注入-君に捧げる悪意の魂- |
+| 429 | [Media.Vision](tracks/08.md#c429) | 1 | シャイニング・レゾナンス |
+| 430 | [Milk Pai](tracks/08.md#c430) | 1 | Iカップ母乳看護婦 ～乳フェチ・乳吸い編～ |
+| 431 | [Minato Carnival](tracks/08.md#c431) | 1 | 辻堂さんのバージンロード |
+| 432 | [Mithril Software](tracks/08.md#c432) | 1 | らぶ魔女！ |
+| 433 | [MOON GODDESS](tracks/08.md#c433) | 1 | マイペットイリヤ |
+| 434 | [Muffin](tracks/08.md#c434) | 1 | はるかどらいぶ！ |
+| 435 | [Mukiryokukan.](tracks/08.md#c435) | 1 | Normalize Human Communication |
+| 436 | [Navel + Lime](tracks/08.md#c436) | 1 | ね～PON？×らいPON！ |
+| 437 | [ninetail](tracks/08.md#c437) | 1 | 機械仕掛けのイヴ ～Dea Ex Machina～ |
+| 438 | [Nippon Cultural Broadcasting Extend](tracks/08.md#c438) | 1 | ハイリゲンシュタットの歌 |
+| 439 | [Nonono Tsuushin](tracks/08.md#c439) | 1 | 落日 |
+| 440 | [ocelot](tracks/08.md#c440) | 1 | デモンパラサイト～悪魔のような天使の彼女～ |
+| 441 | [Octave](tracks/08.md#c441) | 1 | Relict～トキの忘れもの～ |
+| 442 | [Pajamas Soft + Cabbit + SkyFish + POISON EXTASY](tracks/08.md#c442) | 1 | らぶ♥らぶ♥らいふ ～お嬢様７人とラブラブハーレム生活～ |
+| 443 | [Petit Ferret](tracks/08.md#c443) | 1 | ぽぽたん |
+| 444 | [Phi Age](tracks/08.md#c444) | 1 | シェイプシフター |
+| 445 | [Pianissimo](tracks/08.md#c445) | 1 | にゃんにゃこにゃん |
+| 446 | [Pink Chuchu](tracks/08.md#c446) | 1 | 百五十年目の魔法使い |
+| 447 | [Pink Question](tracks/08.md#c447) | 1 | 姫∽神1／2 |
+| 448 | [PL+US](tracks/08.md#c448) | 1 | TRICOLORE -トリコロール- |
+| 449 | [Project L.A + UnicoЯn](tracks/08.md#c449) | 1 | 聖鍵遣いの命題 |
+| 450 | [Pure Wish](tracks/08.md#c450) | 1 | Song of Memories |
+| 451 | [Pureworks](tracks/08.md#c451) | 1 | ホワイトウィングス |
+| 452 | [Quince Soft + Lump of Sugar](tracks/08.md#c452) | 1 | あにまる☆ぱにっく |
+| 453 | [Raccoon](tracks/08.md#c453) | 1 | こいじばし |
+| 454 | [Radi](tracks/08.md#c454) | 1 | オレ様ティーチャー～復讐教師のWebカウンセリング～ |
+| 455 | [RaSeN](tracks/08.md#c455) | 1 | Cafe AQUA |
+| 456 | [Red Entertainment + Hudson Soft + SEGA](tracks/08.md#c456) | 1 | 北へ。White Illumination |
+| 457 | [Rejet + HuneX](tracks/08.md#c457) | 1 | Lucian Bee's: Resurrection Supernova |
+| 458 | [Reon](tracks/08.md#c458) | 1 | 愛サレるームメイト |
+| 459 | [riffraff](tracks/08.md#c459) | 1 | 恋愛家庭教師ルルミ★Coordinate！ |
+| 460 | [Rose Liese](tracks/08.md#c460) | 1 | Strawberry Feels |
+| 461 | [Ruby Party](tracks/08.md#c461) | 1 | 遙かなる時空の中で |
+| 462 | [RusK](tracks/08.md#c462) | 1 | Aster |
+| 463 | [rúf](tracks/08.md#c463) | 1 | つくとり |
+| 464 | [Sail-ring on](tracks/08.md#c464) | 1 | ROUDSTROY |
+| 465 | [Sammy](tracks/08.md#c465) | 1 | 快盗天使ツインエンジェル ～そして神話の乙女たち～ |
+| 466 | [Satomi Shiba](tracks/08.md#c466) | 1 | 送電塔のミメイ |
+| 467 | [SCORE &#91;Shukoa!&#93;](tracks/08.md#c467) | 1 | おキツネSummer ～夏合宿女の子付き～ |
+| 468 | [SEACOXX](tracks/08.md#c468) | 1 | ゾンビのあふれた世界で俺だけが襲われない vol.3 |
+| 469 | [seal-QUALIA](tracks/08.md#c469) | 1 | あまたらすリドルスター |
+| 470 | [Shelf](tracks/08.md#c470) | 1 | かぎろひ～勺景～ |
+| 471 | [Shiratamaco](tracks/08.md#c471) | 1 | 星空鉄道とシロの旅 |
+| 472 | [Silksoft](tracks/08.md#c472) | 1 | Distance -ディスタンス- |
+| 473 | [Sirius](tracks/08.md#c473) | 1 | まいにち好きして |
+| 474 | [skysphere](tracks/08.md#c474) | 1 | 翼をください |
+| 475 | [smart](tracks/08.md#c475) | 1 | フォーチュンクッキー |
+| 476 | [Smile Senki](tracks/08.md#c476) | 1 | 誰が殺したコマドリを |
+| 477 | [SofthouseChara](tracks/08.md#c477) | 1 | アウトベジタブルズ |
+| 478 | [SofthouseChara + KarinProject](tracks/08.md#c478) | 1 | 巣作りカリンちゃん |
+| 479 | [Sony Music Entertainment](tracks/08.md#c479) | 1 | めぐり愛して |
+| 480 | [SORAHANE](tracks/08.md#c480) | 1 | AQUA |
+| 481 | [Spray](tracks/08.md#c481) | 1 | 罪ナル螺旋ノ檻 -Whispers of Iscariot- |
+| 482 | [SQUEEZ](tracks/08.md#c482) | 1 | 凌辱制服女学園～恥蜜に濡れた制服～ |
+| 483 | [StarLight Marry](tracks/08.md#c483) | 1 | 悠久幻想曲 2nd Album |
+| 484 | [Steroider](tracks/08.md#c484) | 1 | LOVEPOTION SIXTYNINE |
+| 485 | [STREGA](tracks/08.md#c485) | 1 | 木洩れ陽のノスタルジーカ -Raggio di sole nostalgico- |
+| 486 | [Studio Blanket](tracks/08.md#c486) | 1 | ゆめみがちーく！ |
+| 487 | [Studio Ciao](tracks/08.md#c487) | 1 | 水の都の洋菓子店 |
+| 488 | [Studio KUMASAN](tracks/08.md#c488) | 1 | ティンクルスターナイツ |
+| 489 | [Studio Ring](tracks/08.md#c489) | 1 | すぱっちゅ！～如何に私がはきものを愛するようになったのか～ |
+| 490 | [Studio Élan](tracks/08.md#c490) | 1 | A Tithe in Blood |
+| 491 | [Sugar and Rockets + Production I.G](tracks/08.md#c491) | 1 | 季節を抱きしめて |
+| 492 | [Sugar House](tracks/08.md#c492) | 1 | おとなり恋戦争！ |
+| 493 | [Sugar Pot](tracks/08.md#c493) | 1 | ツクモノツキ |
+| 494 | [Surf](tracks/08.md#c494) | 1 | 凌辱★家族システム |
+| 495 | [Sweetlight](tracks/08.md#c495) | 1 | BRAVA!! |
+| 496 | [Symphony](tracks/08.md#c496) | 1 | Tiara |
+| 497 | [SYRUP -Many Milk-](tracks/08.md#c497) | 1 | 狙われた女神天使エンゼルティアー ～守った人間達に裏切られて～ |
+| 498 | [SystemSoft Alpha](tracks/08.md#c498) | 1 | 出撃！！乙女たちの戦場2～天翔ける衝撃の絆～ |
+| 499 | [Takumi](tracks/08.md#c499) | 1 | 私は私のまま、誰にでも変われる |
+| 500 | [Takuyo](tracks/08.md#c500) | 1 | 怪盗アプリコット |
+| 501 | [Talisman](tracks/08.md#c501) | 1 | Blaze of Destiny |
+| 502 | [tangentθ](tracks/08.md#c502) | 1 | ボクとセカイのユークリッド |
+| 503 | [Team Doramusuco](tracks/08.md#c503) | 1 | ドヴォルザークの休日 |
+| 504 | [Team GrisGris](tracks/08.md#c504) | 1 | コープスパーティーⅡ Darkness Distortion |
+| 505 | [Team It's Mint](tracks/08.md#c505) | 1 | ガチ乙女クインテット |
+| 506 | [Tenshindou](tracks/08.md#c506) | 1 | Stay With… ～カレンがくれた季節～ |
+| 507 | [The Lotus](tracks/08.md#c507) | 1 | 空色の風琴 |
+| 508 | [Tiger Soft](tracks/08.md#c508) | 1 | むすんで、ひらいて |
+| 509 | [Tiny Bell](tracks/08.md#c509) | 1 | 閉じたセカイのトリコロニー |
+| 510 | [Totometori](tracks/08.md#c510) | 1 | プトリカ 1st.cut:The Reason She Must Perish |
+| 511 | [Triangle](tracks/08.md#c511) | 1 | セイクリッドグラウンド |
+| 512 | [TrymenT](tracks/08.md#c512) | 1 | TrymenT ―今を変えたいと願うあなたへ― AlphA |
+| 513 | [TRYSET](tracks/08.md#c513) | 1 | Myつま |
+| 514 | [Undel](tracks/08.md#c514) | 1 | るるるとささらの先生☆教えて～ボクは女のお坊っちゃま～ |
+| 515 | [Vridge](tracks/08.md#c515) | 1 | 此花2 〜届かないレクイエム〜 |
+| 516 | [Waffle](tracks/08.md#c516) | 1 | 故郷の詩 |
+| 517 | [Will Tame](tracks/08.md#c517) | 1 | 人妻戦士フェリア |
+| 518 | [Winters](tracks/08.md#c518) | 1 | KISS×600 管理人さんのポニーテール |
+| 519 | [Wonder Fool](tracks/08.md#c519) | 1 | 純情化憐フリークス！ |
+| 520 | [WSS playground + Xemono](tracks/08.md#c520) | 1 | NEEDY GIRL OVERDOSE |
+| 521 | [You &amp; I](tracks/08.md#c521) | 1 | Angel Egg |
+| 522 | [Yui Koubou](tracks/08.md#c522) | 1 | ゆうれいは同居人！？ |
+| 523 | [ZyX](tracks/08.md#c523) | 1 | 雷の戦士ライディIII ～逆襲の邪神官～ |
+| 524 | [éstciel + HuneX](tracks/08.md#c524) | 1 | カレイドイヴ |
 
 ## 其他曲目
 
 | 顺位 | 会社与品牌组 | 曲目数 | 收录作品举例 |
 | ---: | --- | ---: | --- |
-| — | [会社待确认](tracks/08.md#c532) | 13 | — |
-| — | [其他作品](tracks/08.md#c533) | 1 | — |
+| — | [会社待确认](tracks/08.md#c525) | 4 | — |
 
-[首页](README.md) · [会社索引](COMPANIES.md) · [歌手索引](ARTISTS.md) · [曲目更新](UPDATES.md) · [下载 Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-13/galgame-tracks-2026-12-13-merged.xlsx)
+[首页](README.md) · [会社索引](COMPANIES.md) · [歌手索引](ARTISTS.md) · [曲目更新](UPDATES.md) · [下载 Excel 曲目表](https://github.com/honey2breeze/galgame-playlist/releases/download/2026-12-14/galgame-tracks-2026-12-14.xlsx)
